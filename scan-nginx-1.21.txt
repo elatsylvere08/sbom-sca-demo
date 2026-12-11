@@ -1,0 +1,966 @@
+NAME                INSTALLED                FIXED IN                                     TYPE    VULNERABILITY     SEVERITY    EPSS           RISK          
+libwebp6            0.6.1-2.1                0.6.1-2.1+deb11u2                            deb     CVE-2023-4863     [38;5;203mHigh[0m        [0m100.0% (99th)  85.6   [1;7;38;5;198m KEV [0m  [0m
+libfreetype6        2.10.4+dfsg-1            2.10.4+dfsg-1+deb11u2                        deb     CVE-2025-27363    [38;5;203mHigh[0m        [0m27.8% (98th)   81.9   [1;7;38;5;198m KEV [0m  [0m
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u7                              deb     CVE-2023-4911     [38;5;203mHigh[0m        [0m63.8% (99th)   80.3   [1;7;38;5;198m KEV [0m  [0m
+libc6               2.31-13+deb11u3          2.31-13+deb11u7                              deb     CVE-2023-4911     [38;5;203mHigh[0m        [0m63.8% (99th)   80.3   [1;7;38;5;198m KEV [0m  [0m
+openssl             1.1.1n                   [38;5;240m1.0.2zf[0m[38;5;240m, [0m1.1.1p[38;5;240m, [0m[38;5;240m3.0.4[0m                       [0mbinary  CVE-2022-2068     [38;5;203mHigh[0m        [0m96.4% (99th)   79.7          
+libnghttp2-14       1.43.0-1                 1.43.0-1+deb11u1                             deb     CVE-2023-44487    [38;5;203mHigh[0m        [0m100.0% (99th)  78.8   [1;7;38;5;198m KEV [0m  [0m
+nginx               1.21.6                   1.25.3                                       binary  CVE-2023-44487    [38;5;203mHigh[0m        [0m100.0% (99th)  78.8   [1;7;38;5;198m KEV [0m  [0m
+nginx               1.21.6-1~bullseye                                                     deb     CVE-2023-44487    [38;5;203mHigh[0m        [0m100.0% (99th)  78.8   [1;7;38;5;198m KEV [0m  [0m
+libsystemd0         247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-50387    [38;5;203mHigh[0m        [0m100.0% (99th)  75.0          
+libudev1            247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-50387    [38;5;203mHigh[0m        [0m100.0% (99th)  75.0          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u10                          deb     CVE-2023-38545    [1;38;5;198mCritical[0m    [0m78.3% (99th)   73.6          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u10                          deb     CVE-2023-38545    [1;38;5;198mCritical[0m    [0m78.3% (99th)   73.6          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u3                             deb     CVE-2022-2068     [38;5;203mHigh[0m        [0m96.4% (99th)   71.3          
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u3                             deb     CVE-2022-2068     [38;5;203mHigh[0m        [0m96.4% (99th)   71.3          
+openssl             1.1.1n                   [38;5;240m1.0.2ze[0m[38;5;240m, [0m1.1.1o[38;5;240m, [0m[38;5;240m3.0.3[0m                       [0mbinary  CVE-2022-1292     [38;5;203mHigh[0m        [0m83.1% (99th)   68.7          
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u9                              deb     CVE-2024-2961     [38;5;203mHigh[0m        [0m88.3% (99th)   65.4          
+libc6               2.31-13+deb11u3          2.31-13+deb11u9                              deb     CVE-2024-2961     [38;5;203mHigh[0m        [0m88.3% (99th)   65.4          
+nginx               1.21.6                   1.30.1                                       binary  CVE-2026-42945    [38;5;203mHigh[0m        [0m69.8% (99th)   55.7          
+libsystemd0         247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-50868    [38;5;203mHigh[0m        [0m74.3% (99th)   55.7          
+libudev1            247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-50868    [38;5;203mHigh[0m        [0m74.3% (99th)   55.7          
+libdb5.3            5.3.28+dfsg1-0.8         (won't fix)                                  deb     CVE-2019-8457     [1;38;5;198mCritical[0m    [0m48.5% (98th)   45.6          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2023-0286     [38;5;203mHigh[0m        [0m59.9% (99th)   44.6          
+openssl             1.1.1n                   [38;5;240m1.0.2zg[0m[38;5;240m, [0m1.1.1t[38;5;240m, [0m[38;5;240m3.0.8[0m                       [0mbinary  CVE-2023-0286     [38;5;203mHigh[0m        [0m59.9% (99th)   44.6          
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2023-0286     [38;5;203mHigh[0m        [0m59.9% (99th)   44.6          
+nginx               1.21.6                   1.30.7[38;5;240m, [0m[38;5;240m1.31.9[0m                               [0mbinary  CVE-2026-123007   [1;38;5;198mCritical[0m    [0m48.8% (98th)   43.1          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-2650     [38;5;178mMedium[0m      [0m73.7% (99th)   42.4          
+openssl             1.1.1n                   [38;5;240m1.0.2zh[0m[38;5;240m, [0m1.1.1u[38;5;240m, [0m[38;5;240m3.0.9[0m[38;5;240m, [0m[38;5;240m3.1.1[0m                [0mbinary  CVE-2023-2650     [38;5;178mMedium[0m      [0m73.7% (99th)   42.4          
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-2650     [38;5;178mMedium[0m      [0m73.7% (99th)   42.4          
+libnghttp2-14       1.43.0-1                 1.43.0-1+deb11u2                             deb     CVE-2024-28182    [38;5;178mMedium[0m      [0m82.0% (99th)   42.2          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-2511     [38;5;178mMedium[0m      [0m59.3% (99th)   32.3          
+openssl             1.1.1n                   1.1.1y[38;5;240m, [0m[38;5;240m3.0.14[0m[38;5;240m, [0m[38;5;240m3.1.6[0m[38;5;240m, [0m[38;5;240m3.2.2[0m                 [0mbinary  CVE-2024-2511     [38;5;178mMedium[0m      [0m59.3% (99th)   32.3          
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-2511     [38;5;178mMedium[0m      [0m59.3% (99th)   32.3          
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u3                      deb     CVE-2022-40303    [38;5;203mHigh[0m        [0m41.4% (98th)   31.0          
+curl                7.74.0                   8.7.0                                        binary  CVE-2024-2398     [38;5;203mHigh[0m        [0m36.1% (98th)   29.0          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u12                          deb     CVE-2024-2398     [38;5;203mHigh[0m        [0m36.1% (98th)   29.0          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u12                          deb     CVE-2024-2398     [38;5;203mHigh[0m        [0m36.1% (98th)   29.0          
+nginx               1.21.6                   1.28.3[38;5;240m, [0m[38;5;240m1.29.7[0m                               [0mbinary  CVE-2026-27654    [38;5;203mHigh[0m        [0m30.9% (98th)   24.6          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-4450     [38;5;203mHigh[0m        [0m28.8% (98th)   21.6          
+openssl             1.1.1n                   1.1.1t[38;5;240m, [0m[38;5;240m3.0.8[0m                                [0mbinary  CVE-2022-4450     [38;5;203mHigh[0m        [0m28.8% (98th)   21.6          
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-4450     [38;5;203mHigh[0m        [0m28.8% (98th)   21.6          
+nginx               1.21.6                   1.30.7[38;5;240m, [0m[38;5;240m1.31.9[0m                               [0mbinary  CVE-2026-123633   [1;38;5;198mCritical[0m    [0m24.3% (97th)   21.4          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32206    [38;5;178mMedium[0m      [0m36.3% (98th)   20.9          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32206    [38;5;178mMedium[0m      [0m36.3% (98th)   20.9          
+curl                7.74.0                   7.84.0                                       binary  CVE-2022-32206    [38;5;178mMedium[0m      [0m36.3% (98th)   19.6          
+zlib1g              1:1.2.11.dfsg-2+deb11u1  1:1.2.11.dfsg-2+deb11u2                      deb     CVE-2022-37434    [1;38;5;198mCritical[0m    [0m19.2% (97th)   18.1          
+libxslt1.1          1.1.34-4                 1.1.34-4+deb11u1                             deb     CVE-2021-30560    [38;5;203mHigh[0m        [0m20.4% (97th)   16.6          
+nginx               1.21.6                   1.30.7[38;5;240m, [0m[38;5;240m1.31.9[0m                               [0mbinary  CVE-2026-123634   [1;38;5;198mCritical[0m    [0m18.3% (97th)   16.2          
+curl                7.74.0                   7.84.0                                       binary  CVE-2022-32205    [38;5;178mMedium[0m      [0m31.5% (98th)   14.6          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32205    [38;5;178mMedium[0m      [0m31.5% (98th)   14.6          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32205    [38;5;178mMedium[0m      [0m31.5% (98th)   14.6          
+nginx               1.21.6                   1.30.7[38;5;240m, [0m[38;5;240m1.31.9[0m                               [0mbinary  CVE-2026-113425   [1;38;5;198mCritical[0m    [0m14.9% (96th)   13.1          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-4304     [38;5;178mMedium[0m      [0m23.5% (97th)   12.8          
+openssl             1.1.1n                   [38;5;240m1.0.2zg[0m[38;5;240m, [0m1.1.1t[38;5;240m, [0m[38;5;240m3.0.8[0m                       [0mbinary  CVE-2022-4304     [38;5;178mMedium[0m      [0m23.5% (97th)   12.8          
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-4304     [38;5;178mMedium[0m      [0m23.5% (97th)   12.8          
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2022-43551    [38;5;203mHigh[0m        [0m16.6% (97th)   12.4          
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2022-43551    [38;5;203mHigh[0m        [0m16.6% (97th)   12.4          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u13                          deb     CVE-2024-7264     [38;5;178mMedium[0m      [0m20.2% (97th)   11.6          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u13                          deb     CVE-2024-7264     [38;5;178mMedium[0m      [0m20.2% (97th)   11.6          
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32207    [1;38;5;198mCritical[0m    [0m12.3% (96th)   11.6          
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32207    [1;38;5;198mCritical[0m    [0m12.3% (96th)   11.6          
+curl                7.74.0                   8.9.1                                        binary  CVE-2024-7264     [38;5;178mMedium[0m      [0m20.2% (97th)   11.5          
+curl                7.74.0                   7.84.0                                       binary  CVE-2022-32207    [1;38;5;198mCritical[0m    [0m12.3% (96th)   11.1          
+curl                7.74.0                   7.78.0                                       binary  CVE-2021-22926    [38;5;203mHigh[0m        [0m15.1% (96th)   10.7          
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-9143     [38;5;203mHigh[0m        [0m12.5% (96th)   10.2          
+openssl             1.1.1n                   [38;5;240m1.0.2zl[0m[38;5;240m, [0m1.1.1zb[38;5;240m, [0m[38;5;240m3.0.16[0m[38;5;240m, [0m[38;5;240m3.1.8[0m[38;5;240m, [0m[38;5;240m3.2.4[0m[38;5;240m, ...[0m  [0mbinary  CVE-2024-9143     [38;5;203mHigh[0m        [0m12.5% (96th)   10.2          
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-9143     [38;5;203mHigh[0m        [0m12.5% (96th)   10.2          
+krb5                1.18.3                   1.18.4[38;5;240m, [0m[38;5;240m1.19.2[0m                               [0mbinary  CVE-2021-36222    [38;5;203mHigh[0m        [0m9.3% (95th)    6.4           
+curl                7.74.0                   7.86.0                                       binary  CVE-2022-32221    [1;38;5;198mCritical[0m    [0m6.6% (94th)    6.2           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u5                           deb     CVE-2022-32221    [1;38;5;198mCritical[0m    [0m6.6% (94th)    6.2           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u5                           deb     CVE-2022-32221    [1;38;5;198mCritical[0m    [0m6.6% (94th)    6.2           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22945    [1;38;5;198mCritical[0m    [0m6.7% (94th)    6.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22945    [1;38;5;198mCritical[0m    [0m6.7% (94th)    6.0           
+nginx               1.21.6-1~bullseye                                                     deb     CVE-2026-42533    [1;38;5;198mCritical[0m    [0m6.5% (94th)    5.9           
+nginx               1.21.6                   1.30.4[38;5;240m, [0m[38;5;240m1.31.3[0m                               [0mbinary  CVE-2026-42533    [1;38;5;198mCritical[0m    [0m6.5% (94th)    5.8           
+krb5                1.18.3                   1.19.4                                       binary  CVE-2022-42898    [38;5;203mHigh[0m        [0m6.9% (94th)    5.6           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u3                             deb     CVE-2022-42898    [38;5;203mHigh[0m        [0m6.9% (94th)    5.6           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u3                             deb     CVE-2022-42898    [38;5;203mHigh[0m        [0m6.9% (94th)    5.6           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u3                             deb     CVE-2022-42898    [38;5;203mHigh[0m        [0m6.9% (94th)    5.6           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u3                             deb     CVE-2022-42898    [38;5;203mHigh[0m        [0m6.9% (94th)    5.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-5535     [1;38;5;198mCritical[0m    [0m6.1% (93rd)    5.6           
+openssl             1.1.1n                   [38;5;240m1.0.2zk[0m[38;5;240m, [0m1.1.1za[38;5;240m, [0m[38;5;240m3.0.15[0m[38;5;240m, [0m[38;5;240m3.1.7[0m[38;5;240m, [0m[38;5;240m3.2.3[0m[38;5;240m, ...[0m  [0mbinary  CVE-2024-5535     [1;38;5;198mCritical[0m    [0m6.1% (93rd)    5.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-5535     [1;38;5;198mCritical[0m    [0m6.1% (93rd)    5.6           
+gzip                1.10                     1.12                                         binary  CVE-2022-1271     [38;5;203mHigh[0m        [0m5.9% (93rd)    4.8           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32208    [38;5;178mMedium[0m      [0m8.4% (95th)    4.6           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-32208    [38;5;178mMedium[0m      [0m8.4% (95th)    4.6           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u3                      deb     CVE-2022-40304    [38;5;203mHigh[0m        [0m5.8% (93rd)    4.4           
+curl                7.74.0                   7.84.0                                       binary  CVE-2022-32208    [38;5;178mMedium[0m      [0m8.4% (95th)    4.3           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2023-0215     [38;5;203mHigh[0m        [0m5.5% (93rd)    4.1           
+openssl             1.1.1n                   [38;5;240m1.0.2zg[0m[38;5;240m, [0m1.1.1t[38;5;240m, [0m[38;5;240m3.0.8[0m                       [0mbinary  CVE-2023-0215     [38;5;203mHigh[0m        [0m5.5% (93rd)    4.1           
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2023-0215     [38;5;203mHigh[0m        [0m5.5% (93rd)    4.1           
+libgnutls30         3.7.1-5                                                               deb     CVE-2011-3389     [38;5;240mNegligible[0m  [0m73.3% (99th)   3.7           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22946    [38;5;203mHigh[0m        [0m4.5% (91st)    3.4           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22946    [38;5;203mHigh[0m        [0m4.5% (91st)    3.4           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1v-0~deb11u1                             deb     CVE-2023-3446     [38;5;178mMedium[0m      [0m6.5% (94th)    3.4           
+openssl             1.1.1n                   [38;5;240m1.0.2zi[0m[38;5;240m, [0m1.1.1v[38;5;240m, [0m[38;5;240m3.0.10[0m[38;5;240m, [0m[38;5;240m3.1.2[0m               [0mbinary  CVE-2023-3446     [38;5;178mMedium[0m      [0m6.5% (94th)    3.4           
+openssl             1.1.1n-0+deb11u2         1.1.1v-0~deb11u1                             deb     CVE-2023-3446     [38;5;178mMedium[0m      [0m6.5% (94th)    3.4           
+curl                7.74.0                   7.79.0                                       binary  CVE-2021-22946    [38;5;203mHigh[0m        [0m4.5% (91st)    3.2           
+openssl             1.1.1n                   [38;5;240m1.0.2zq[0m[38;5;240m, [0m1.1.1zh[38;5;240m, [0m[38;5;240m3.0.21[0m[38;5;240m, [0m[38;5;240m3.4.6[0m[38;5;240m, [0m[38;5;240m3.5.7[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-45447    [38;5;203mHigh[0m        [0m4.0% (90th)    3.2           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-45447    [38;5;203mHigh[0m        [0m4.0% (90th)    3.1           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-45447    [38;5;203mHigh[0m        [0m4.0% (90th)    3.1           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-4741     [1;38;5;198mCritical[0m    [0m3.3% (88th)    3.1           
+openssl             1.1.1n                   1.1.1y[38;5;240m, [0m[38;5;240m3.0.14[0m[38;5;240m, [0m[38;5;240m3.1.6[0m[38;5;240m, [0m[38;5;240m3.2.2[0m[38;5;240m, [0m[38;5;240m3.3.1[0m          [0mbinary  CVE-2024-4741     [1;38;5;198mCritical[0m    [0m3.3% (88th)    3.1           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-4741     [1;38;5;198mCritical[0m    [0m3.3% (88th)    3.1           
+libpcre2-8-0        10.36-2                  10.36-2+deb11u1                              deb     CVE-2022-1586     [1;38;5;198mCritical[0m    [0m3.4% (89th)    3.0           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0464     [38;5;203mHigh[0m        [0m4.0% (90th)    3.0           
+openssl             1.1.1n                   [38;5;240m1.0.2zh[0m[38;5;240m, [0m1.1.1u[38;5;240m, [0m[38;5;240m3.0.9[0m[38;5;240m, [0m[38;5;240m3.1.1[0m                [0mbinary  CVE-2023-0464     [38;5;203mHigh[0m        [0m4.0% (90th)    3.0           
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0464     [38;5;203mHigh[0m        [0m4.0% (90th)    3.0           
+curl                7.74.0                   7.78.0                                       binary  CVE-2021-22925    [38;5;178mMedium[0m      [0m5.4% (92nd)    2.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2023-5678     [38;5;178mMedium[0m      [0m5.1% (92nd)    2.6           
+openssl             1.1.1n                   [38;5;240m1.0.2zj[0m[38;5;240m, [0m1.1.1x[38;5;240m, [0m[38;5;240m3.0.13[0m[38;5;240m, [0m[38;5;240m3.1.5[0m               [0mbinary  CVE-2023-5678     [38;5;178mMedium[0m      [0m5.1% (92nd)    2.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2023-5678     [38;5;178mMedium[0m      [0m5.1% (92nd)    2.6           
+libfreetype6        2.10.4+dfsg-1            2.10.4+dfsg-1+deb11u1                        deb     CVE-2022-27404    [1;38;5;198mCritical[0m    [0m2.8% (87th)    2.6           
+libtasn1-6          4.16.0-2                 4.16.0-2+deb11u1                             deb     CVE-2021-46848    [1;38;5;198mCritical[0m    [0m2.8% (87th)    2.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-2097     [38;5;178mMedium[0m      [0m4.9% (92nd)    2.5           
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u4                             deb     CVE-2022-2097     [38;5;178mMedium[0m      [0m4.9% (92nd)    2.5           
+libfreetype6        2.10.4+dfsg-1            2.10.4+dfsg-1+deb11u1                        deb     CVE-2022-27406    [38;5;203mHigh[0m        [0m3.4% (89th)    2.5           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27775    [38;5;203mHigh[0m        [0m3.3% (89th)    2.5           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27775    [38;5;203mHigh[0m        [0m3.3% (89th)    2.5           
+openssl             1.1.1n                   1.1.1q[38;5;240m, [0m[38;5;240m3.0.5[0m                                [0mbinary  CVE-2022-2097     [38;5;178mMedium[0m      [0m4.9% (92nd)    2.5           
+libpcre2-8-0        10.36-2                  10.36-2+deb11u1                              deb     CVE-2022-1587     [1;38;5;198mCritical[0m    [0m2.8% (86th)    2.5           
+libtirpc-common     1.3.1-1                  1.3.1-1+deb11u1                              deb     CVE-2021-46828    [38;5;203mHigh[0m        [0m3.2% (88th)    2.4           
+libtirpc3           1.3.1-1                  1.3.1-1+deb11u1                              deb     CVE-2021-46828    [38;5;203mHigh[0m        [0m3.2% (88th)    2.4           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u5                             deb     CVE-2022-43680    [38;5;203mHigh[0m        [0m3.2% (88th)    2.4           
+curl                7.74.0                   7.83.0                                       binary  CVE-2022-27775    [38;5;203mHigh[0m        [0m3.3% (89th)    2.4           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27776    [38;5;178mMedium[0m      [0m4.1% (91st)    2.4           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27776    [38;5;178mMedium[0m      [0m4.1% (91st)    2.4           
+curl                7.74.0                   7.78.0                                       binary  CVE-2021-22922    [38;5;178mMedium[0m      [0m4.3% (91st)    2.3           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27782    [38;5;203mHigh[0m        [0m3.1% (88th)    2.3           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27782    [38;5;203mHigh[0m        [0m3.1% (88th)    2.3           
+curl                7.74.0                   7.83.1                                       binary  CVE-2022-27782    [38;5;203mHigh[0m        [0m3.1% (88th)    2.2           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27781    [38;5;203mHigh[0m        [0m2.9% (87th)    2.2           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27781    [38;5;203mHigh[0m        [0m2.9% (87th)    2.2           
+libfreetype6        2.10.4+dfsg-1            2.10.4+dfsg-1+deb11u1                        deb     CVE-2022-27405    [38;5;203mHigh[0m        [0m2.9% (87th)    2.2           
+curl                7.74.0                   7.83.0                                       binary  CVE-2022-27776    [38;5;178mMedium[0m      [0m4.1% (91st)    2.1           
+curl                7.74.0                   7.77.0                                       binary  CVE-2021-22897    [38;5;178mMedium[0m      [0m4.2% (91st)    2.1           
+curl                7.74.0                   7.83.1                                       binary  CVE-2022-27781    [38;5;203mHigh[0m        [0m2.9% (87th)    2.1           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-52356    [38;5;203mHigh[0m        [0m2.7% (86th)    2.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u10                          deb     CVE-2023-38546    [38;5;36mLow[0m         [0m6.0% (93rd)    2.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u10                          deb     CVE-2023-38546    [38;5;36mLow[0m         [0m6.0% (93rd)    2.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22924    [38;5;36mLow[0m         [0m5.9% (93rd)    2.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22924    [38;5;36mLow[0m         [0m5.9% (93rd)    2.0           
+curl                7.74.0                   8.0.0                                        binary  CVE-2023-27534    [38;5;203mHigh[0m        [0m2.4% (85th)    2.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27534    [38;5;203mHigh[0m        [0m2.4% (85th)    2.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27534    [38;5;203mHigh[0m        [0m2.4% (85th)    2.0           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u4                             deb     CVE-2022-40674    [38;5;203mHigh[0m        [0m2.5% (85th)    2.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-22576    [38;5;203mHigh[0m        [0m2.5% (85th)    2.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-22576    [38;5;203mHigh[0m        [0m2.5% (85th)    2.0           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-33845    [1;38;5;198mCritical[0m    [0m2.1% (82nd)    1.9           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2022-42916    [38;5;203mHigh[0m        [0m2.5% (85th)    1.9           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2022-42916    [38;5;203mHigh[0m        [0m2.5% (85th)    1.9           
+curl                7.74.0                   8.1.0                                        binary  CVE-2023-28319    [38;5;203mHigh[0m        [0m2.5% (85th)    1.9           
+curl                7.74.0                   7.83.0                                       binary  CVE-2022-22576    [38;5;203mHigh[0m        [0m2.5% (85th)    1.9           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u5                      deb     CVE-2022-2309     [38;5;203mHigh[0m        [0m2.4% (85th)    1.8           
+curl                7.74.0                   8.0.0                                        binary  CVE-2023-27533    [38;5;203mHigh[0m        [0m2.2% (82nd)    1.8           
+libgcrypt20         1.8.7-6                  (won't fix)                                  deb     CVE-2021-33560    [38;5;203mHigh[0m        [0m2.4% (84th)    1.8           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27533    [38;5;203mHigh[0m        [0m2.2% (82nd)    1.8           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27533    [38;5;203mHigh[0m        [0m2.2% (82nd)    1.8           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u2                              deb     CVE-2022-2509     [38;5;203mHigh[0m        [0m2.3% (83rd)    1.7           
+krb5                1.18.3                   1.21.3                                       binary  CVE-2024-37371    [1;38;5;198mCritical[0m    [0m1.9% (80th)    1.7           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37371    [1;38;5;198mCritical[0m    [0m1.9% (80th)    1.7           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37371    [1;38;5;198mCritical[0m    [0m1.9% (80th)    1.7           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37371    [1;38;5;198mCritical[0m    [0m1.9% (80th)    1.7           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37371    [1;38;5;198mCritical[0m    [0m1.9% (80th)    1.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-0727     [38;5;178mMedium[0m      [0m3.2% (88th)    1.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zj[0m[38;5;240m, [0m1.1.1x[38;5;240m, [0m[38;5;240m3.0.13[0m[38;5;240m, [0m[38;5;240m3.1.5[0m               [0mbinary  CVE-2024-0727     [38;5;178mMedium[0m      [0m3.2% (88th)    1.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u2                             deb     CVE-2024-0727     [38;5;178mMedium[0m      [0m3.2% (88th)    1.7           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u8                      deb     CVE-2025-49796    [1;38;5;198mCritical[0m    [0m1.8% (79th)    1.6           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22947    [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22947    [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u4                             deb     CVE-2025-9230     [1;38;5;198mCritical[0m    [0m1.8% (78th)    1.6           
+openssl             1.1.1n                   [38;5;240m1.0.2zm[0m[38;5;240m, [0m1.1.1zd[38;5;240m, [0m[38;5;240m3.0.18[0m[38;5;240m, [0m[38;5;240m3.2.6[0m[38;5;240m, [0m[38;5;240m3.3.5[0m[38;5;240m, ...[0m  [0mbinary  CVE-2025-9230     [1;38;5;198mCritical[0m    [0m1.8% (78th)    1.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u4                             deb     CVE-2025-9230     [1;38;5;198mCritical[0m    [0m1.8% (78th)    1.6           
+gpgv                2.2.27-2+deb11u1         2.2.27-2+deb11u2                             deb     CVE-2022-34903    [38;5;178mMedium[0m      [0m2.9% (87th)    1.6           
+krb5                1.18.3                   1.20.2                                       binary  CVE-2023-36054    [38;5;178mMedium[0m      [0m2.8% (87th)    1.6           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u4                             deb     CVE-2023-36054    [38;5;178mMedium[0m      [0m2.8% (87th)    1.6           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u4                             deb     CVE-2023-36054    [38;5;178mMedium[0m      [0m2.8% (87th)    1.6           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u4                             deb     CVE-2023-36054    [38;5;178mMedium[0m      [0m2.8% (87th)    1.6           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u4                             deb     CVE-2023-36054    [38;5;178mMedium[0m      [0m2.8% (87th)    1.6           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u6                             deb     CVE-2023-52425    [38;5;203mHigh[0m        [0m2.1% (82nd)    1.6           
+libgd3              2.3.0-2                  2.3.0-2+deb11u1                              deb     CVE-2021-40145    [38;5;203mHigh[0m        [0m2.1% (82nd)    1.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1v-0~deb11u1                             deb     CVE-2023-3817     [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+openssl             1.1.1n                   3.0.10[38;5;240m, [0m[38;5;240m3.1.2[0m                                [0mbinary  CVE-2023-3817     [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+openssl             1.1.1n-0+deb11u2         1.1.1v-0~deb11u1                             deb     CVE-2023-3817     [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+curl                7.74.0                   7.79.0                                       binary  CVE-2021-22947    [38;5;178mMedium[0m      [0m3.0% (88th)    1.6           
+curl                7.74.0                   7.87.0                                       binary  CVE-2022-43552    [38;5;178mMedium[0m      [0m2.9% (87th)    1.6           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u5                           deb     CVE-2022-43552    [38;5;178mMedium[0m      [0m2.9% (87th)    1.6           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u5                           deb     CVE-2022-43552    [38;5;178mMedium[0m      [0m2.9% (87th)    1.6           
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1    (won't fix)                                  deb     CVE-2023-2953     [38;5;203mHigh[0m        [0m2.0% (81st)    1.5           
+curl                7.74.0                   7.85.0                                       binary  CVE-2022-35252    [38;5;36mLow[0m         [0m4.3% (91st)    1.5           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u3                           deb     CVE-2022-35252    [38;5;36mLow[0m         [0m4.3% (91st)    1.5           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u3                           deb     CVE-2022-35252    [38;5;36mLow[0m         [0m4.3% (91st)    1.5           
+curl                7.74.0                   8.1.0                                        binary  CVE-2023-28320    [38;5;178mMedium[0m      [0m2.7% (86th)    1.4           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3970     [38;5;203mHigh[0m        [0m1.7% (78th)    1.4           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22898    [38;5;36mLow[0m         [0m4.5% (91st)    1.4           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2021-22898    [38;5;36mLow[0m         [0m4.5% (91st)    1.4           
+libtiff5            4.2.0-1+deb11u1          (won't fix)                                  deb     CVE-2023-52355    [38;5;203mHigh[0m        [0m1.8% (79th)    1.4           
+nginx               1.21.6                   1.26.3[38;5;240m, [0m[38;5;240m1.27.4[0m                               [0mbinary  CVE-2025-23419    [38;5;178mMedium[0m      [0m2.8% (87th)    1.4           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u8                      deb     CVE-2024-34459    [38;5;203mHigh[0m        [0m1.8% (79th)    1.3           
+nginx               1.21.6-1~bullseye                                                     deb     CVE-2009-4487     [38;5;240mNegligible[0m  [0m26.8% (98th)   1.3           
+curl                7.74.0                   7.77.0                                       binary  CVE-2021-22898    [38;5;36mLow[0m         [0m4.5% (91st)    1.3           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u6                             deb     CVE-2024-45492    [1;38;5;198mCritical[0m    [0m1.4% (73rd)    1.3           
+libtiff5            4.2.0-1+deb11u1          (won't fix)                                  deb     CVE-2023-6277     [38;5;178mMedium[0m      [0m2.3% (83rd)    1.3           
+krb5                1.18.3                   1.18.5[38;5;240m, [0m[38;5;240m1.19.3[0m                               [0mbinary  CVE-2021-37750    [38;5;178mMedium[0m      [0m2.5% (85th)    1.3           
+curl                7.74.0                   8.12.0                                       binary  CVE-2025-0725     [38;5;203mHigh[0m        [0m1.7% (78th)    1.3           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u6                             deb     CVE-2024-45490    [38;5;203mHigh[0m        [0m1.7% (78th)    1.3           
+libx11-6            2:1.7.2-1                2:1.7.2-1+deb11u1                            deb     CVE-2023-3138     [38;5;203mHigh[0m        [0m1.7% (77th)    1.3           
+libx11-data         2:1.7.2-1                2:1.7.2-1+deb11u1                            deb     CVE-2023-3138     [38;5;203mHigh[0m        [0m1.7% (77th)    1.3           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u5                              deb     CVE-2024-0553     [38;5;203mHigh[0m        [0m1.7% (77th)    1.2           
+perl-base           5.32.1-4+deb11u2         5.32.1-4+deb11u4                             deb     CVE-2023-31484    [38;5;203mHigh[0m        [0m1.6% (76th)    1.2           
+openssl             1.1.1n                   1.1.1w[38;5;240m, [0m[38;5;240m3.0.11[0m[38;5;240m, [0m[38;5;240m3.1.3[0m                        [0mbinary  CVE-2023-4807     [38;5;203mHigh[0m        [0m1.6% (76th)    1.2           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u8                              deb     CVE-2025-32988    [38;5;203mHigh[0m        [0m1.5% (76th)    1.2           
+libzstd1            1.4.8+dfsg-2.1           (won't fix)                                  deb     CVE-2022-4899     [38;5;203mHigh[0m        [0m1.6% (76th)    1.2           
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2026-63076    [38;5;203mHigh[0m        [0m1.6% (76th)    1.2           
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2026-63076    [38;5;203mHigh[0m        [0m1.6% (76th)    1.2           
+curl                7.74.0                   8.16.0                                       binary  CVE-2025-9086     [38;5;203mHigh[0m        [0m1.5% (76th)    1.2           
+curl                7.74.0                   8.5.0                                        binary  CVE-2023-46218    [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u11                          deb     CVE-2023-46218    [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u11                          deb     CVE-2023-46218    [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2025-59375    [38;5;203mHigh[0m        [0m1.5% (75th)    1.1           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2024-9681     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2024-9681     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42009    [38;5;203mHigh[0m        [0m1.5% (75th)    1.1           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2024-7006     [38;5;203mHigh[0m        [0m1.5% (75th)    1.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u1                              deb     CVE-2021-4209     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+e2fsprogs           1.46.2-2                 1.46.2-2+deb11u1                             deb     CVE-2022-1304     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libcom-err2         1.46.2-2                 1.46.2-2+deb11u1                             deb     CVE-2022-1304     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libext2fs2          1.46.2-2                 1.46.2-2+deb11u1                             deb     CVE-2022-1304     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libss2              1.46.2-2                 1.46.2-2+deb11u1                             deb     CVE-2022-1304     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+logsave             1.46.2-2                 1.46.2-2+deb11u1                             deb     CVE-2022-1304     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u3                              deb     CVE-2023-0361     [38;5;203mHigh[0m        [0m1.5% (75th)    1.1           
+curl                7.74.0                   8.11.0                                       binary  CVE-2024-9681     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2024-56171    [1;38;5;198mCritical[0m    [0m1.2% (69th)    1.1           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u8                      deb     CVE-2025-6021     [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libtasn1-6          4.16.0-2                 (won't fix)                                  deb     CVE-2025-13151    [38;5;203mHigh[0m        [0m1.5% (74th)    1.1           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-34526    [38;5;178mMedium[0m      [0m1.9% (80th)    1.1           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2023-4813     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2023-4813     [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27774    [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u2                           deb     CVE-2022-27774    [38;5;178mMedium[0m      [0m2.0% (81st)    1.1           
+libgd3              2.3.0-2                  2.3.0-2+deb11u1                              deb     CVE-2021-38115    [38;5;178mMedium[0m      [0m1.9% (80th)    1.1           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u6                             deb     CVE-2024-45491    [1;38;5;198mCritical[0m    [0m1.1% (67th)    1.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u5                              deb     CVE-2024-0567     [38;5;203mHigh[0m        [0m1.4% (73rd)    1.0           
+libxpm4             1:3.5.12-1               1:3.5.12-1.1~deb11u1                         deb     CVE-2022-4883     [38;5;203mHigh[0m        [0m1.3% (71st)    1.0           
+curl                7.74.0                   7.88.0                                       binary  CVE-2023-23916    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u7                           deb     CVE-2023-23916    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u7                           deb     CVE-2023-23916    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+libxpm4             1:3.5.12-1               1:3.5.12-1.1~deb11u1                         deb     CVE-2022-46285    [38;5;203mHigh[0m        [0m1.4% (73rd)    1.0           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42010    [1;38;5;198mCritical[0m    [0m1.1% (66th)    1.0           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-33846    [38;5;203mHigh[0m        [0m1.4% (73rd)    1.0           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33599    [38;5;203mHigh[0m        [0m1.3% (71st)    1.0           
+libc6               2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33599    [38;5;203mHigh[0m        [0m1.3% (71st)    1.0           
+libxslt1.1          1.1.34-4                 1.1.34-4+deb11u3                             deb     CVE-2025-7424     [38;5;203mHigh[0m        [0m1.4% (72nd)    1.0           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2024-8176     [38;5;203mHigh[0m        [0m1.4% (72nd)    1.0           
+curl                7.74.0                   7.83.0                                       binary  CVE-2022-27774    [38;5;178mMedium[0m      [0m2.0% (81st)    1.0           
+libxpm4             1:3.5.12-1               1:3.5.12-1.1~deb11u1                         deb     CVE-2022-44617    [38;5;203mHigh[0m        [0m1.3% (72nd)    1.0           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2024-25062    [38;5;203mHigh[0m        [0m1.3% (71st)    1.0           
+curl                7.74.0                   8.1.0                                        binary  CVE-2023-28321    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u9                           deb     CVE-2023-28321    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u9                           deb     CVE-2023-28321    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27535    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27535    [38;5;178mMedium[0m      [0m1.8% (79th)    1.0           
+libtinfo6           6.2+20201114-2           6.2+20201114-2+deb11u1                       deb     CVE-2022-29458    [38;5;203mHigh[0m        [0m1.3% (72nd)    1.0           
+ncurses-base        6.2+20201114-2           6.2+20201114-2+deb11u1                       deb     CVE-2022-29458    [38;5;203mHigh[0m        [0m1.3% (72nd)    1.0           
+ncurses-bin         6.2+20201114-2           6.2+20201114-2+deb11u1                       deb     CVE-2022-29458    [38;5;203mHigh[0m        [0m1.3% (72nd)    1.0           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2013-0340     [38;5;240mNegligible[0m  [0m19.4% (97th)   1.0           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27536    [38;5;178mMedium[0m      [0m1.8% (78th)    1.0           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27536    [38;5;178mMedium[0m      [0m1.8% (78th)    1.0           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0465     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0466     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+openssl             1.1.1n                   [38;5;240m1.0.2zh[0m[38;5;240m, [0m1.1.1u[38;5;240m, [0m[38;5;240m3.0.9[0m[38;5;240m, [0m[38;5;240m3.1.1[0m                [0mbinary  CVE-2023-0465     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+openssl             1.1.1n                   [38;5;240m1.0.2zh[0m[38;5;240m, [0m1.1.1u[38;5;240m, [0m[38;5;240m3.0.9[0m[38;5;240m, [0m[38;5;240m3.1.1[0m                [0mbinary  CVE-2023-0466     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0465     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+openssl             1.1.1n-0+deb11u2         1.1.1n-0+deb11u5                             deb     CVE-2023-0466     [38;5;178mMedium[0m      [0m1.8% (79th)    0.9           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-1622     [38;5;178mMedium[0m      [0m1.7% (78th)    0.9           
+curl                7.74.0                   7.78.0                                       binary  CVE-2021-22923    [38;5;178mMedium[0m      [0m2.0% (81st)    0.9           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2023-4806     [38;5;178mMedium[0m      [0m1.6% (76th)    0.9           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2023-4806     [38;5;178mMedium[0m      [0m1.6% (76th)    0.9           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-92391    [38;5;203mHigh[0m        [0m1.2% (68th)    0.9           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u2                             deb     CVE-2026-25646    [38;5;203mHigh[0m        [0m1.1% (67th)    0.9           
+nginx               1.21.6                   1.30.6[38;5;240m, [0m[38;5;240m1.31.7[0m                               [0mbinary  CVE-2026-15176    [1;38;5;198mCritical[0m    [0m1.0% (63rd)    0.9           
+libssh2-1           1.9.0-2                  1.9.0-2+deb11u1                              deb     CVE-2020-22218    [38;5;203mHigh[0m        [0m1.2% (68th)    0.9           
+nginx               1.21.6                                                                binary  CVE-2022-41742    [38;5;203mHigh[0m        [0m1.2% (69th)    0.9           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u7                              deb     CVE-2025-9900     [38;5;203mHigh[0m        [0m1.0% (65th)    0.9           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u8                      deb     CVE-2025-49794    [1;38;5;198mCritical[0m    [0m0.9% (62nd)    0.8           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-23914    [1;38;5;198mCritical[0m    [0m0.9% (62nd)    0.8           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-23914    [1;38;5;198mCritical[0m    [0m0.9% (62nd)    0.8           
+curl                7.74.0                   8.1.0                                        binary  CVE-2023-28322    [38;5;36mLow[0m         [0m2.2% (83rd)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u5                              deb     CVE-2023-40745    [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2519     [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2521     [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+tar                 1.34+dfsg-1              1.34+dfsg-1+deb11u1                          deb     CVE-2022-48303    [38;5;178mMedium[0m      [0m1.5% (76th)    0.8           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-66046    [38;5;203mHigh[0m        [0m1.0% (64th)    0.8           
+nginx               1.21.6                   1.28.3[38;5;240m, [0m[38;5;240m1.29.7[0m                               [0mbinary  CVE-2026-27651    [38;5;203mHigh[0m        [0m1.0% (65th)    0.8           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2025-27113    [38;5;203mHigh[0m        [0m1.1% (66th)    0.8           
+libgd3              2.3.0-2                  2.3.0-2+deb11u1                              deb     CVE-2021-40812    [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33601    [38;5;203mHigh[0m        [0m1.1% (66th)    0.8           
+libc6               2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33601    [38;5;203mHigh[0m        [0m1.1% (66th)    0.8           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u3                             deb     CVE-2026-33416    [38;5;203mHigh[0m        [0m1.1% (65th)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3627     [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u4                              deb     CVE-2023-5981     [38;5;178mMedium[0m      [0m1.4% (73rd)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2520     [38;5;178mMedium[0m      [0m1.3% (72nd)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u5                              deb     CVE-2023-41175    [38;5;178mMedium[0m      [0m1.3% (72nd)    0.8           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-34180    [38;5;203mHigh[0m        [0m1.0% (65th)    0.8           
+openssl             1.1.1n                   [38;5;240m1.0.2zq[0m[38;5;240m, [0m1.1.1zh[38;5;240m, [0m[38;5;240m3.0.21[0m[38;5;240m, [0m[38;5;240m3.4.6[0m[38;5;240m, [0m[38;5;240m3.5.7[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-34180    [38;5;203mHigh[0m        [0m1.0% (65th)    0.8           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-34180    [38;5;203mHigh[0m        [0m1.0% (65th)    0.8           
+libxslt1.1          1.1.34-4                 1.1.34-4+deb11u3                             deb     CVE-2023-40403    [38;5;178mMedium[0m      [0m1.3% (72nd)    0.8           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27538    [38;5;178mMedium[0m      [0m1.5% (74th)    0.8           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u8                           deb     CVE-2023-27538    [38;5;178mMedium[0m      [0m1.5% (74th)    0.8           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2058     [38;5;178mMedium[0m      [0m1.3% (72nd)    0.8           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u4                      deb     CVE-2023-29469    [38;5;178mMedium[0m      [0m1.3% (71st)    0.8           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u5                      deb     CVE-2016-3709     [38;5;178mMedium[0m      [0m1.4% (72nd)    0.8           
+libtinfo6           6.2+20201114-2           6.2+20201114-2+deb11u2                       deb     CVE-2023-29491    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+ncurses-base        6.2+20201114-2           6.2+20201114-2+deb11u2                       deb     CVE-2023-29491    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+ncurses-bin         6.2+20201114-2           6.2+20201114-2+deb11u2                       deb     CVE-2023-29491    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u9                           deb     CVE-2023-28322    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u9                           deb     CVE-2023-28322    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28388    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zp[0m[38;5;240m, [0m1.1.1zg[38;5;240m, [0m[38;5;240m3.0.20[0m[38;5;240m, [0m[38;5;240m3.3.7[0m[38;5;240m, [0m[38;5;240m3.4.5[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-28388    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28388    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u8                              deb     CVE-2025-32990    [38;5;203mHigh[0m        [0m0.9% (62nd)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3597     [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3599     [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+nginx               1.21.6                   1.28.3[38;5;240m, [0m[38;5;240m1.29.7[0m                               [0mbinary  CVE-2026-32647    [38;5;203mHigh[0m        [0m0.9% (62nd)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2056     [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2057     [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3598     [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3626     [38;5;178mMedium[0m      [0m1.3% (70th)    0.7           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40355    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40355    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40355    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40355    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+nginx               1.21.6                   1.30.1                                       binary  CVE-2026-42946    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+nginx               1.21.6                   1.28.3[38;5;240m, [0m[38;5;240m1.29.7[0m                               [0mbinary  CVE-2026-27784    [38;5;178mMedium[0m      [0m1.2% (68th)    0.7           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u4                      deb     CVE-2023-28484    [38;5;178mMedium[0m      [0m1.2% (70th)    0.7           
+libwebp6            0.6.1-2.1                0.6.1-2.1+deb11u1                            deb     CVE-2023-1999     [38;5;203mHigh[0m        [0m1.0% (62nd)    0.7           
+bsdutils            1:2.36.1-8+deb11u1       2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libblkid1           2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libmount1           2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libsmartcols1       2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libuuid1            2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+mount               2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+util-linux          2.36.1                   2.39.4[38;5;240m, [0m[38;5;240m2.40.1[0m                               [0mbinary  CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+util-linux          2.36.1-8+deb11u1         2.36.1-8+deb11u2                             deb     CVE-2024-28085    [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zs[0m[38;5;240m, [0m1.1.1zj[38;5;240m, [0m[38;5;240m3.0.23[0m[38;5;240m, [0m[38;5;240m3.4.8[0m[38;5;240m, [0m[38;5;240m3.5.9[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-84782    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-46219    [38;5;178mMedium[0m      [0m1.3% (72nd)    0.7           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-46219    [38;5;178mMedium[0m      [0m1.3% (72nd)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-25434    [38;5;203mHigh[0m        [0m0.8% (59th)    0.7           
+krb5                1.18.3                                                                binary  CVE-2026-40355    [38;5;203mHigh[0m        [0m1.0% (63rd)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-3618     [38;5;178mMedium[0m      [0m1.2% (69th)    0.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69421    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zn[0m[38;5;240m, [0m1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, ...[0m  [0mbinary  CVE-2025-69421    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69421    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+curl                7.74.0                   8.14.2[38;5;240m, [0m[38;5;240m8.16.1[0m[38;5;240m, [0m[38;5;240m8.20.1[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-19931    [1;38;5;198mCritical[0m    [0m0.7% (55th)    0.7           
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2026-63072    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n                   1.1.1zi[38;5;240m, [0m[38;5;240m3.0.22[0m[38;5;240m, [0m[38;5;240m3.4.7[0m[38;5;240m, [0m[38;5;240m3.5.8[0m[38;5;240m, [0m[38;5;240m3.6.4[0m[38;5;240m, ...[0m    [0mbinary  CVE-2026-63072    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2026-63072    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28390    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zp[0m[38;5;240m, [0m1.1.1zg[38;5;240m, [0m[38;5;240m3.0.20[0m[38;5;240m, [0m[38;5;240m3.3.7[0m[38;5;240m, [0m[38;5;240m3.4.5[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-28390    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28390    [38;5;203mHigh[0m        [0m0.9% (61st)    0.7           
+nginx               1.21.6-1~bullseye        (won't fix)                                  deb     CVE-2013-0337     [38;5;36mLow[0m         [0m2.2% (83rd)    0.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69420    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+openssl             1.1.1n                   1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, [0m[38;5;240m3.5.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2025-69420    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69420    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33600    [38;5;178mMedium[0m      [0m1.2% (69th)    0.7           
+libc6               2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33600    [38;5;178mMedium[0m      [0m1.2% (69th)    0.7           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u7                              deb     CVE-2024-12243    [38;5;178mMedium[0m      [0m1.3% (71st)    0.7           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28389    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+openssl             1.1.1n                   [38;5;240m1.0.2zp[0m[38;5;240m, [0m1.1.1zg[38;5;240m, [0m[38;5;240m3.0.20[0m[38;5;240m, [0m[38;5;240m3.3.7[0m[38;5;240m, [0m[38;5;240m3.4.5[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-28389    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28389    [38;5;203mHigh[0m        [0m0.9% (60th)    0.7           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-1623     [38;5;178mMedium[0m      [0m1.3% (70th)    0.7           
+perl-base           5.32.1-4+deb11u2         5.32.1-4+deb11u4                             deb     CVE-2020-16156    [38;5;203mHigh[0m        [0m0.9% (59th)    0.7           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-11856    [1;38;5;198mCritical[0m    [0m0.7% (54th)    0.6           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-11856    [1;38;5;198mCritical[0m    [0m0.7% (54th)    0.6           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-11856    [1;38;5;198mCritical[0m    [0m0.7% (54th)    0.6           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-3316     [38;5;178mMedium[0m      [0m1.1% (67th)    0.6           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-87864    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+curl                7.74.0                   8.11.1                                       binary  CVE-2024-11053    [38;5;36mLow[0m         [0m2.0% (81st)    0.6           
+libnghttp2-14       1.43.0-1                 1.43.0-1+deb11u3                             deb     CVE-2026-27135    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-92388    [1;38;5;198mCritical[0m    [0m0.7% (54th)    0.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-7383     [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+openssl             1.1.1n                   [38;5;240m1.0.2zq[0m[38;5;240m, [0m1.1.1zh[38;5;240m, [0m[38;5;240m3.0.21[0m[38;5;240m, [0m[38;5;240m3.4.6[0m[38;5;240m, [0m[38;5;240m3.5.7[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-7383     [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-7383     [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u4                              deb     CVE-2021-3999     [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+libc6               2.31-13+deb11u3          2.31-13+deb11u4                              deb     CVE-2021-3999     [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2023-39615    [38;5;178mMedium[0m      [0m1.1% (66th)    0.6           
+perl-base           5.32.1-4+deb11u2         5.32.1-4+deb11u3                             deb     CVE-2023-47038    [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40356    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40356    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40356    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u8                             deb     CVE-2026-40356    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+libsystemd0         247.3-7                  247.3-7+deb11u7                              deb     CVE-2025-4598     [38;5;178mMedium[0m      [0m1.3% (71st)    0.6           
+libudev1            247.3-7                  247.3-7+deb11u7                              deb     CVE-2025-4598     [38;5;178mMedium[0m      [0m1.3% (71st)    0.6           
+openssl             1.1.1n                   1.1.1zj[38;5;240m, [0m[38;5;240m3.0.23[0m[38;5;240m, [0m[38;5;240m3.4.8[0m[38;5;240m, [0m[38;5;240m3.5.9[0m[38;5;240m, [0m[38;5;240m3.6.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2026-75806    [38;5;178mMedium[0m      [0m1.2% (69th)    0.6           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-86414    [1;38;5;198mCritical[0m    [0m0.7% (53rd)    0.6           
+libexpat1           2.2.10-2+deb11u3         2.2.10-2+deb11u7                             deb     CVE-2024-50602    [38;5;178mMedium[0m      [0m1.1% (67th)    0.6           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u3                             deb     CVE-2026-33636    [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+perl-base           5.32.1-4+deb11u2         (won't fix)                                  deb     CVE-2026-8376     [1;38;5;198mCritical[0m    [0m0.6% (52nd)    0.6           
+nginx               1.21.6                                                                binary  CVE-2022-41741    [38;5;203mHigh[0m        [0m0.8% (58th)    0.6           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-5260     [38;5;203mHigh[0m        [0m0.8% (57th)    0.6           
+libtinfo6           6.2+20201114-2           (won't fix)                                  deb     CVE-2023-50495    [38;5;178mMedium[0m      [0m1.0% (65th)    0.6           
+ncurses-base        6.2+20201114-2           (won't fix)                                  deb     CVE-2023-50495    [38;5;178mMedium[0m      [0m1.0% (65th)    0.6           
+ncurses-bin         6.2+20201114-2           (won't fix)                                  deb     CVE-2023-50495    [38;5;178mMedium[0m      [0m1.0% (65th)    0.6           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-8924     [1;38;5;198mCritical[0m    [0m0.7% (53rd)    0.6           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8924     [1;38;5;198mCritical[0m    [0m0.7% (53rd)    0.6           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8924     [1;38;5;198mCritical[0m    [0m0.7% (53rd)    0.6           
+nginx               1.21.6                   1.30.4[38;5;240m, [0m[38;5;240m1.31.3[0m                               [0mbinary  CVE-2026-60005    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+krb5                1.18.3                                                                binary  CVE-2026-40356    [38;5;203mHigh[0m        [0m0.8% (59th)    0.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28387    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+openssl             1.1.1n                   1.1.1zg[38;5;240m, [0m[38;5;240m3.0.20[0m[38;5;240m, [0m[38;5;240m3.3.7[0m[38;5;240m, [0m[38;5;240m3.4.5[0m[38;5;240m, [0m[38;5;240m3.5.6[0m[38;5;240m, ...[0m    [0mbinary  CVE-2026-28387    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u7                             deb     CVE-2026-28387    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+nginx               1.21.6-1~bullseye                                                     deb     CVE-2026-60005    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-42766    [38;5;178mMedium[0m      [0m1.1% (65th)    0.6           
+openssl             1.1.1n                   [38;5;240m1.0.2zq[0m[38;5;240m, [0m1.1.1zh[38;5;240m, [0m[38;5;240m3.0.21[0m[38;5;240m, [0m[38;5;240m3.4.6[0m[38;5;240m, [0m[38;5;240m3.5.7[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-42766    [38;5;178mMedium[0m      [0m1.1% (65th)    0.6           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-42766    [38;5;178mMedium[0m      [0m1.1% (65th)    0.6           
+libtasn1-6          4.16.0-2                 4.16.0-2+deb11u2                             deb     CVE-2024-12133    [38;5;178mMedium[0m      [0m1.1% (67th)    0.6           
+libjpeg62-turbo     1:2.0.6-4                (won't fix)                                  deb     CVE-2021-46822    [38;5;178mMedium[0m      [0m1.1% (66th)    0.6           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m                       [0mbinary  CVE-2026-92389    [38;5;203mHigh[0m        [0m0.7% (55th)    0.6           
+krb5                1.18.3                   1.21.3                                       binary  CVE-2024-37370    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37370    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37370    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37370    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u5                             deb     CVE-2024-37370    [38;5;203mHigh[0m        [0m0.7% (56th)    0.6           
+libssh2-1           1.9.0-2                  (won't fix)                                  deb     CVE-2026-7598     [1;38;5;198mCritical[0m    [0m0.6% (51st)    0.6           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2023-45322    [38;5;178mMedium[0m      [0m1.0% (63rd)    0.6           
+libtiff5            4.2.0-1+deb11u1          (won't fix)                                  deb     CVE-2022-40090    [38;5;178mMedium[0m      [0m0.9% (62nd)    0.5           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-9076     [38;5;203mHigh[0m        [0m0.7% (55th)    0.5           
+openssl             1.1.1n                   [38;5;240m1.0.2zq[0m[38;5;240m, [0m1.1.1zh[38;5;240m, [0m[38;5;240m3.0.21[0m[38;5;240m, [0m[38;5;240m3.4.6[0m[38;5;240m, [0m[38;5;240m3.5.7[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-9076     [38;5;203mHigh[0m        [0m0.7% (55th)    0.5           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u8                             deb     CVE-2026-9076     [38;5;203mHigh[0m        [0m0.7% (55th)    0.5           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-12087    [1;38;5;198mCritical[0m    [0m0.6% (49th)    0.5           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-23915    [38;5;178mMedium[0m      [0m0.9% (61st)    0.5           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2023-23915    [38;5;178mMedium[0m      [0m0.9% (61st)    0.5           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u10                     deb     CVE-2026-0990     [38;5;178mMedium[0m      [0m1.0% (62nd)    0.5           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-42496    [1;38;5;198mCritical[0m    [0m0.6% (48th)    0.5           
+curl                7.74.0                   8.14.2[38;5;240m, [0m[38;5;240m8.16.1[0m[38;5;240m, [0m[38;5;240m8.20.1[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-18924    [1;38;5;198mCritical[0m    [0m0.6% (48th)    0.5           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-57433    [1;38;5;198mCritical[0m    [0m0.5% (46th)    0.5           
+libsystemd0         247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-7008     [38;5;178mMedium[0m      [0m0.9% (61st)    0.5           
+libudev1            247.3-7                  247.3-7+deb11u6                              deb     CVE-2023-7008     [38;5;178mMedium[0m      [0m0.9% (61st)    0.5           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5450     [1;38;5;198mCritical[0m    [0m0.5% (45th)    0.5           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5450     [1;38;5;198mCritical[0m    [0m0.5% (45th)    0.5           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u8                              deb     CVE-2026-4775     [38;5;203mHigh[0m        [0m0.6% (52nd)    0.5           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-13221    [1;38;5;198mCritical[0m    [0m0.5% (46th)    0.5           
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2026-52490    [1;38;5;198mCritical[0m    [0m0.5% (45th)    0.5           
+libssh2-1           1.9.0-2                                                               deb     CVE-2025-15661    [38;5;178mMedium[0m      [0m0.8% (59th)    0.5           
+libssh2-1           1.9.0-2                                                               deb     CVE-2026-66032    [38;5;203mHigh[0m        [0m0.6% (49th)    0.5           
+curl                7.74.0                   8.10.0                                       binary  CVE-2024-8096     [38;5;178mMedium[0m      [0m0.8% (58th)    0.5           
+curl                7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u14                          deb     CVE-2024-8096     [38;5;178mMedium[0m      [0m0.8% (58th)    0.5           
+libcurl4            7.74.0-1.3+deb11u1       7.74.0-1.3+deb11u14                          deb     CVE-2024-8096     [38;5;178mMedium[0m      [0m0.8% (58th)    0.5           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69419    [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+openssl             1.1.1n                   1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, [0m[38;5;240m3.5.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2025-69419    [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69419    [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+gzip                1.10-4+deb11u1           (won't fix)                                  deb     CVE-2026-41992    [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-0915     [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+libc6               2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-0915     [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u13                             deb     CVE-2025-4802     [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+libc6               2.31-13+deb11u3          2.31-13+deb11u13                             deb     CVE-2025-4802     [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u8                              deb     CVE-2025-6395     [38;5;178mMedium[0m      [0m0.8% (58th)    0.5           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-87866    [1;38;5;198mCritical[0m    [0m0.5% (45th)    0.5           
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2026-54874    [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+openssl             1.1.1n                   [38;5;240m1.0.2zr[0m[38;5;240m, [0m1.1.1zi[38;5;240m, [0m[38;5;240m3.0.22[0m[38;5;240m, [0m[38;5;240m3.4.7[0m[38;5;240m, [0m[38;5;240m3.5.8[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-54874    [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2026-54874    [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+gzip                1.10                                                                  binary  CVE-2026-41992    [38;5;203mHigh[0m        [0m0.6% (51st)    0.5           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-5773     [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-5773     [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-5773     [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-8927     [1;38;5;198mCritical[0m    [0m0.5% (44th)    0.5           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8927     [1;38;5;198mCritical[0m    [0m0.5% (44th)    0.5           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8927     [1;38;5;198mCritical[0m    [0m0.5% (44th)    0.5           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u7                      deb     CVE-2025-32415    [38;5;203mHigh[0m        [0m0.6% (50th)    0.5           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-92390    [38;5;203mHigh[0m        [0m0.6% (49th)    0.4           
+libsystemd0         247.3-7                  247.3-7+deb11u2                              deb     CVE-2022-4415     [38;5;178mMedium[0m      [0m0.8% (58th)    0.4           
+libudev1            247.3-7                  247.3-7+deb11u2                              deb     CVE-2022-4415     [38;5;178mMedium[0m      [0m0.8% (58th)    0.4           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-48959    [38;5;203mHigh[0m        [0m0.6% (48th)    0.4           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-3833     [38;5;203mHigh[0m        [0m0.6% (49th)    0.4           
+curl                7.74.0                   8.14.2[38;5;240m, [0m[38;5;240m8.16.1[0m[38;5;240m, [0m[38;5;240m8.20.1[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-80231    [38;5;203mHigh[0m        [0m0.6% (48th)    0.4           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-94266    [38;5;203mHigh[0m        [0m0.6% (47th)    0.4           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-6253     [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6253     [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6253     [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+dpkg                1.20.10                  1.20.14                                      deb     CVE-2025-6297     [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+nginx               1.21.6                   1.30.1                                       binary  CVE-2026-42934    [38;5;178mMedium[0m      [0m0.8% (56th)    0.4           
+nginx               1.21.6-1~bullseye                                                     deb     CVE-2026-56434    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libtinfo6           6.2+20201114-2           (won't fix)                                  deb     CVE-2025-69720    [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+ncurses-base        6.2+20201114-2           (won't fix)                                  deb     CVE-2025-69720    [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+ncurses-bin         6.2+20201114-2           (won't fix)                                  deb     CVE-2025-69720    [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+libx11-6            2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43787    [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+libx11-data         2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43787    [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42015    [38;5;178mMedium[0m      [0m0.8% (57th)    0.4           
+curl                7.74.0                   8.14.3[38;5;240m, [0m[38;5;240m8.16.2[0m[38;5;240m, [0m[38;5;240m8.20.2[0m[38;5;240m, [0m[38;5;240m8.23.0[0m               [0mbinary  CVE-2026-87865    [38;5;203mHigh[0m        [0m0.5% (46th)    0.4           
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2026-12912    [38;5;203mHigh[0m        [0m0.5% (46th)    0.4           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-9538     [38;5;203mHigh[0m        [0m0.5% (45th)    0.4           
+nginx               1.21.6                   1.30.1                                       binary  CVE-2026-40701    [38;5;178mMedium[0m      [0m0.7% (55th)    0.4           
+nginx               1.21.6                   1.30.4[38;5;240m, [0m[38;5;240m1.31.3[0m                               [0mbinary  CVE-2026-56434    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libpam-modules      1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2025-6020     [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libpam-modules-bin  1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2025-6020     [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libpam-runtime      1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2025-6020     [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libpam0g            1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2025-6020     [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+curl                7.74.0                   8.18.0                                       binary  CVE-2025-14524    [38;5;178mMedium[0m      [0m0.7% (55th)    0.4           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2025-14524    [38;5;178mMedium[0m      [0m0.7% (55th)    0.4           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2025-14524    [38;5;178mMedium[0m      [0m0.7% (55th)    0.4           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u6                              deb     CVE-2024-28834    [38;5;178mMedium[0m      [0m0.7% (55th)    0.4           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-45186    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+krb5                1.18.3                   1.22                                         binary  CVE-2025-24528    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u6                             deb     CVE-2025-24528    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u6                             deb     CVE-2025-24528    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u6                             deb     CVE-2025-24528    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u6                             deb     CVE-2025-24528    [38;5;203mHigh[0m        [0m0.5% (44th)    0.4           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-42497    [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2025-15281    [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libc6               2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2025-15281    [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+nginx               1.21.6                   1.30.3[38;5;240m, [0m[38;5;240m1.31.2[0m                               [0mbinary  CVE-2026-48142    [38;5;178mMedium[0m      [0m0.7% (54th)    0.4           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42011    [38;5;203mHigh[0m        [0m0.5% (43rd)    0.4           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u3                             deb     CVE-2024-13176    [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+openssl             1.1.1n                   [38;5;240m1.0.2zl[0m[38;5;240m, [0m1.1.1zb[38;5;240m, [0m[38;5;240m3.0.16[0m[38;5;240m, [0m[38;5;240m3.1.8[0m[38;5;240m, [0m[38;5;240m3.2.4[0m[38;5;240m, ...[0m  [0mbinary  CVE-2024-13176    [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u3                             deb     CVE-2024-13176    [38;5;178mMedium[0m      [0m0.7% (56th)    0.4           
+libx11-6            2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43785    [38;5;178mMedium[0m      [0m0.7% (53rd)    0.4           
+libx11-data         2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43785    [38;5;178mMedium[0m      [0m0.7% (53rd)    0.4           
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1                                                 deb     CVE-2017-17740    [38;5;240mNegligible[0m  [0m7.0% (94th)    0.4           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42013    [38;5;203mHigh[0m        [0m0.4% (40th)    0.4           
+util-linux          2.36.1                   2.37.3                                       binary  CVE-2021-3996     [38;5;178mMedium[0m      [0m0.6% (52nd)    0.3           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u9                              deb     CVE-2025-14831    [38;5;178mMedium[0m      [0m0.7% (53rd)    0.3           
+util-linux          2.36.1                   2.37.3                                       binary  CVE-2021-3995     [38;5;178mMedium[0m      [0m0.6% (52nd)    0.3           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-48962    [38;5;203mHigh[0m        [0m0.4% (39th)    0.3           
+libssh2-1           1.9.0-2                                                               deb     CVE-2026-58050    [38;5;203mHigh[0m        [0m0.4% (40th)    0.3           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-4046     [38;5;203mHigh[0m        [0m0.4% (39th)    0.3           
+libc6               2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-4046     [38;5;203mHigh[0m        [0m0.4% (39th)    0.3           
+libxml2             2.9.10+dfsg-6.7+deb11u2  (won't fix)                                  deb     CVE-2026-6653     [1;38;5;198mCritical[0m    [0m0.3% (30th)    0.3           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u1                             deb     CVE-2025-64720    [38;5;203mHigh[0m        [0m0.4% (40th)    0.3           
+libicu67            67.1-7                   67.1-7+deb11u1                               deb     CVE-2025-5222     [38;5;203mHigh[0m        [0m0.4% (39th)    0.3           
+libssh2-1           1.9.0-2                                                               deb     CVE-2026-66034    [38;5;203mHigh[0m        [0m0.4% (37th)    0.3           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-1355     [38;5;178mMedium[0m      [0m0.6% (48th)    0.3           
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2026-63074    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2026-63074    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+openssl             1.1.1n                   [38;5;240m1.0.2zt[0m[38;5;240m, [0m1.1.1zk[38;5;240m, [0m[38;5;240m3.0.24[0m[38;5;240m, [0m[38;5;240m3.5.10[0m[38;5;240m, ...[0m        [0mbinary  CVE-2026-107496   [38;5;203mHigh[0m        [0m0.4% (37th)    0.3           
+krb5                1.18.3                                                                binary  CVE-2026-107778   [38;5;203mHigh[0m        [0m0.4% (39th)    0.3           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-0861     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libc6               2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2026-0861     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+curl                7.74.0                   8.18.0                                       binary  CVE-2025-15079    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2026-22796    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+openssl             1.1.1n                   [38;5;240m1.0.2zn[0m[38;5;240m, [0m1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-22796    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2026-22796    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-19487    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2953     [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-1354     [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+liblzma5            5.2.5-2.1~deb11u1        5.2.5-2.1~deb11u2                            deb     CVE-2026-34743    [38;5;178mMedium[0m      [0m0.6% (49th)    0.3           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33602    [38;5;203mHigh[0m        [0m0.4% (36th)    0.3           
+libc6               2.31-13+deb11u3          2.31-13+deb11u10                             deb     CVE-2024-33602    [38;5;203mHigh[0m        [0m0.4% (36th)    0.3           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-41080    [38;5;203mHigh[0m        [0m0.4% (36th)    0.3           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-8932     [38;5;203mHigh[0m        [0m0.4% (35th)    0.3           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8932     [38;5;203mHigh[0m        [0m0.4% (35th)    0.3           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8932     [38;5;203mHigh[0m        [0m0.4% (35th)    0.3           
+bash                5.1-2+b3                 (won't fix)                                  deb     CVE-2022-3715     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+bash                5.1.4                    5.1.8                                        binary  CVE-2022-3715     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2025-24928    [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2018-20796    [38;5;240mNegligible[0m  [0m5.8% (93rd)    0.3           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2018-20796    [38;5;240mNegligible[0m  [0m5.8% (93rd)    0.3           
+krb5                1.18.3                                                                binary  CVE-2026-107708   [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5928     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5928     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u7                      deb     CVE-2025-32414    [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libssh2-1           1.9.0-2                                                               deb     CVE-2026-58051    [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+curl                7.74.0                   8.14.2[38;5;240m, [0m[38;5;240m8.16.1[0m[38;5;240m, [0m[38;5;240m8.20.1[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-82209    [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+curl                7.74.0                   8.14.2[38;5;240m, [0m[38;5;240m8.16.1[0m[38;5;240m, [0m[38;5;240m8.20.1[0m[38;5;240m, [0m[38;5;240m8.22.0[0m               [0mbinary  CVE-2026-80230    [38;5;203mHigh[0m        [0m0.4% (33rd)    0.3           
+tar                 1.34+dfsg-1              (won't fix)                                  deb     CVE-2026-5704     [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u1                             deb     CVE-2025-66293    [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+nginx               1.21.6                   1.29.5                                       binary  CVE-2026-1642     [38;5;203mHigh[0m        [0m0.4% (34th)    0.3           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-3570     [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+util-linux          2.36.1                                                                binary  CVE-2021-37600    [38;5;178mMedium[0m      [0m0.7% (53rd)    0.3           
+nginx               1.21.6                   1.30.6[38;5;240m, [0m[38;5;240m1.31.7[0m                               [0mbinary  CVE-2026-97629    [38;5;178mMedium[0m      [0m0.5% (41st)    0.3           
+libxslt1.1          1.1.34-4                 1.1.34-4+deb11u2                             deb     CVE-2024-55549    [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+libxslt1.1          1.1.34-4                 1.1.34-4+deb11u2                             deb     CVE-2025-24855    [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42012    [38;5;203mHigh[0m        [0m0.4% (33rd)    0.3           
+perl-base           5.32.1-4+deb11u2         5.32.1-4+deb11u5                             deb     CVE-2025-40909    [38;5;178mMedium[0m      [0m0.5% (44th)    0.3           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-6429     [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6429     [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6429     [38;5;178mMedium[0m      [0m0.5% (46th)    0.3           
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2017-16232    [38;5;240mNegligible[0m  [0m5.4% (93rd)    0.3           
+bsdutils            1:2.36.1-8+deb11u1       (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+libblkid1           2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+libmount1           2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+libsmartcols1       2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+libuuid1            2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+mount               2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+util-linux          2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-9547     [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2023-30774    [38;5;178mMedium[0m      [0m0.5% (45th)    0.3           
+krb5                1.18.3                                                                binary  CVE-2007-3149     [38;5;203mHigh[0m        [0m0.4% (32nd)    0.3           
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1                                                 deb     CVE-2015-3276     [38;5;240mNegligible[0m  [0m5.3% (92nd)    0.3           
+curl                7.74.0                   8.19.0                                       binary  CVE-2026-3784     [38;5;178mMedium[0m      [0m0.5% (41st)    0.3           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-3784     [38;5;178mMedium[0m      [0m0.5% (41st)    0.3           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-3784     [38;5;178mMedium[0m      [0m0.5% (41st)    0.3           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-7017     [38;5;203mHigh[0m        [0m0.4% (31st)    0.3           
+curl                7.74.0                   8.19.0                                       binary  CVE-2026-3783     [38;5;178mMedium[0m      [0m0.5% (44th)    0.3           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-3783     [38;5;178mMedium[0m      [0m0.5% (44th)    0.3           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-3783     [38;5;178mMedium[0m      [0m0.5% (44th)    0.3           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-7168     [38;5;178mMedium[0m      [0m0.5% (43rd)    0.3           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-7168     [38;5;178mMedium[0m      [0m0.5% (43rd)    0.3           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-7168     [38;5;178mMedium[0m      [0m0.5% (43rd)    0.3           
+libx11-6            2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43786    [38;5;178mMedium[0m      [0m0.5% (43rd)    0.3           
+libx11-data         2:1.7.2-1                2:1.7.2-1+deb11u2                            deb     CVE-2023-43786    [38;5;178mMedium[0m      [0m0.5% (43rd)    0.3           
+util-linux          2.36.1                                                                binary  CVE-2026-3184     [38;5;178mMedium[0m      [0m0.5% (45th)    0.2           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-5545     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-5545     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-5545     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libpam-modules      1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2024-22365    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+libpam-modules-bin  1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2024-22365    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+libpam-runtime      1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2024-22365    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+libpam0g            1.4.0-9+deb11u1          1.4.0-9+deb11u2                              deb     CVE-2024-22365    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-48281    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+openssl             1.1.1n                   1.1.1zk[38;5;240m, [0m[38;5;240m3.0.24[0m[38;5;240m, [0m[38;5;240m3.5.10[0m[38;5;240m, [0m[38;5;240m4.0.4[0m[38;5;240m, [0m[38;5;240m4.1.1[0m        [0mbinary  CVE-2026-84786    [38;5;203mHigh[0m        [0m0.3% (26th)    0.2           
+libsystemd0         247.3-7                  247.3-7+deb11u2                              deb     CVE-2022-3821     [38;5;178mMedium[0m      [0m0.4% (40th)    0.2           
+libudev1            247.3-7                  247.3-7+deb11u2                              deb     CVE-2022-3821     [38;5;178mMedium[0m      [0m0.4% (40th)    0.2           
+libgssapi-krb5-2    1.18.3-6+deb11u1         1.18.3-6+deb11u7                             deb     CVE-2025-3576     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libk5crypto3        1.18.3-6+deb11u1         1.18.3-6+deb11u7                             deb     CVE-2025-3576     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libkrb5-3           1.18.3-6+deb11u1         1.18.3-6+deb11u7                             deb     CVE-2025-3576     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libkrb5support0     1.18.3-6+deb11u1         1.18.3-6+deb11u7                             deb     CVE-2025-3576     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+nginx               1.21.6                   1.29.1                                       binary  CVE-2025-53859    [38;5;178mMedium[0m      [0m0.5% (41st)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-19499    [38;5;203mHigh[0m        [0m0.3% (23rd)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-19499    [38;5;203mHigh[0m        [0m0.3% (23rd)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0802     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0804     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0799     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0800     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0801     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0803     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-8286     [38;5;203mHigh[0m        [0m0.3% (22nd)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8286     [38;5;203mHigh[0m        [0m0.3% (22nd)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8286     [38;5;203mHigh[0m        [0m0.3% (22nd)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0797     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0798     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0795     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-0796     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-4645     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2026-75803    [1;38;5;198mCritical[0m    [0m0.2% (16th)    0.2           
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2026-75803    [1;38;5;198mCritical[0m    [0m0.2% (16th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-2908     [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-6276     [38;5;203mHigh[0m        [0m0.3% (23rd)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6276     [38;5;203mHigh[0m        [0m0.3% (23rd)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-6276     [38;5;203mHigh[0m        [0m0.3% (23rd)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-25433    [38;5;178mMedium[0m      [0m0.4% (38th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-26966    [38;5;178mMedium[0m      [0m0.4% (37th)    0.2           
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2021-22922    [38;5;240mNegligible[0m  [0m4.3% (91st)    0.2           
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2021-22922    [38;5;240mNegligible[0m  [0m4.3% (91st)    0.2           
+curl                7.74.0                   8.21.0                                       binary  CVE-2026-8458     [38;5;178mMedium[0m      [0m0.4% (33rd)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8458     [38;5;178mMedium[0m      [0m0.4% (33rd)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-8458     [38;5;178mMedium[0m      [0m0.4% (33rd)    0.2           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-6238     [38;5;178mMedium[0m      [0m0.4% (32nd)    0.2           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-6238     [38;5;178mMedium[0m      [0m0.4% (32nd)    0.2           
+curl                7.74.0                   8.16.0                                       binary  CVE-2025-10966    [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u1                             deb     CVE-2025-65018    [38;5;203mHigh[0m        [0m0.3% (21st)    0.2           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u6                      deb     CVE-2022-49043    [38;5;203mHigh[0m        [0m0.3% (19th)    0.2           
+libxpm4             1:3.5.12-1               1:3.5.12-1.1+deb11u1                         deb     CVE-2023-43788    [38;5;178mMedium[0m      [0m0.4% (34th)    0.2           
+util-linux          2.36.1                   2.37.4                                       binary  CVE-2022-0563     [38;5;178mMedium[0m      [0m0.4% (39th)    0.2           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u12                             deb     CVE-2025-0395     [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+libc6               2.31-13+deb11u3          2.31-13+deb11u12                             deb     CVE-2025-0395     [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+tar                 1.34+dfsg-1                                                           deb     CVE-2005-2541     [38;5;240mNegligible[0m  [0m4.0% (90th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u6                              deb     CVE-2023-26965    [38;5;178mMedium[0m      [0m0.4% (33rd)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-77117    [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-80489    [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-77117    [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-80489    [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+openssl             1.1.1n                   [38;5;240m1.0.2zs[0m[38;5;240m, [0m1.1.1zj[38;5;240m, [0m[38;5;240m3.0.23[0m[38;5;240m, [0m[38;5;240m3.4.8[0m[38;5;240m, [0m[38;5;240m3.5.9[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-35189    [38;5;178mMedium[0m      [0m0.4% (33rd)    0.2           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u6                              deb     CVE-2024-28835    [38;5;178mMedium[0m      [0m0.4% (35th)    0.2           
+libxpm4             1:3.5.12-1               1:3.5.12-1.1+deb11u1                         deb     CVE-2023-43789    [38;5;178mMedium[0m      [0m0.4% (32nd)    0.2           
+libpam-modules      1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2026-54411    [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libpam-modules-bin  1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2026-54411    [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libpam-runtime      1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2026-54411    [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libpam0g            1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2026-54411    [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u5                              deb     CVE-2023-3576     [38;5;178mMedium[0m      [0m0.4% (31st)    0.2           
+libsepol1           3.1-1                    3.1-1+deb11u1                                deb     CVE-2021-36086    [38;5;36mLow[0m         [0m0.6% (49th)    0.2           
+libc-bin            2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5435     [38;5;203mHigh[0m        [0m0.2% (16th)    0.2           
+libc6               2.31-13+deb11u3          (won't fix)                                  deb     CVE-2026-5435     [38;5;203mHigh[0m        [0m0.2% (16th)    0.2           
+curl                7.74.0                   8.20.0                                       binary  CVE-2026-4873     [38;5;178mMedium[0m      [0m0.3% (28th)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-4873     [38;5;178mMedium[0m      [0m0.3% (28th)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-4873     [38;5;178mMedium[0m      [0m0.3% (28th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u4                              deb     CVE-2023-25435    [38;5;178mMedium[0m      [0m0.3% (29th)    0.2           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-7010     [38;5;178mMedium[0m      [0m0.3% (24th)    0.2           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u10                     deb     CVE-2026-0989     [38;5;36mLow[0m         [0m0.5% (44th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2869     [38;5;178mMedium[0m      [0m0.3% (27th)    0.2           
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-57432    [38;5;203mHigh[0m        [0m0.2% (12th)    0.2           
+curl                7.74.0                   8.19.0                                       binary  CVE-2026-1965     [38;5;178mMedium[0m      [0m0.3% (23rd)    0.2           
+curl                7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-1965     [38;5;178mMedium[0m      [0m0.3% (23rd)    0.2           
+libcurl4            7.74.0-1.3+deb11u1       (won't fix)                                  deb     CVE-2026-1965     [38;5;178mMedium[0m      [0m0.3% (23rd)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2867     [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2022-2868     [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-25210    [38;5;203mHigh[0m        [0m0.2% (12th)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2019-1010022  [38;5;240mNegligible[0m  [0m3.2% (88th)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2019-1010022  [38;5;240mNegligible[0m  [0m3.2% (88th)    0.2           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u2                             deb     CVE-2026-22695    [38;5;203mHigh[0m        [0m0.2% (13th)    0.2           
+openssl             1.1.1n                   [38;5;240m1.0.2zs[0m[38;5;240m, [0m1.1.1zj[38;5;240m, [0m[38;5;240m3.0.23[0m[38;5;240m, [0m[38;5;240m3.4.8[0m[38;5;240m, [0m[38;5;240m3.5.9[0m[38;5;240m, ...[0m  [0mbinary  CVE-2026-54872    [38;5;36mLow[0m         [0m0.5% (43rd)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2019-1010024  [38;5;240mNegligible[0m  [0m3.2% (88th)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2019-1010024  [38;5;240mNegligible[0m  [0m3.2% (88th)    0.2           
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u3                              deb     CVE-2023-30086    [38;5;178mMedium[0m      [0m0.3% (24th)    0.2           
+nginx               1.21.6                   1.26.2[38;5;240m, [0m[38;5;240m1.27.1[0m                               [0mbinary  CVE-2024-7347     [38;5;178mMedium[0m      [0m0.3% (26th)    0.2           
+tar                 1.34+dfsg-1              1.34+dfsg-1+deb11u1                          deb     CVE-2023-39804    [38;5;178mMedium[0m      [0m0.3% (22nd)    0.2           
+curl                7.74.0                   8.18.0                                       binary  CVE-2025-15224    [38;5;36mLow[0m         [0m0.5% (45th)    0.2           
+libpcre3            2:8.39-13                                                             deb     CVE-2017-11164    [38;5;240mNegligible[0m  [0m3.1% (88th)    0.2           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2019-1010023  [38;5;240mNegligible[0m  [0m3.1% (88th)    0.2           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2019-1010023  [38;5;240mNegligible[0m  [0m3.1% (88th)    0.2           
+nginx               1.21.6                   1.28.3[38;5;240m, [0m[38;5;240m1.29.7[0m                               [0mbinary  CVE-2026-28753    [38;5;178mMedium[0m      [0m0.3% (24th)    0.1           
+libpam-modules      1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2024-10041    [38;5;178mMedium[0m      [0m0.3% (25th)    0.1           
+libpam-modules-bin  1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2024-10041    [38;5;178mMedium[0m      [0m0.3% (25th)    0.1           
+libpam-runtime      1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2024-10041    [38;5;178mMedium[0m      [0m0.3% (25th)    0.1           
+libpam0g            1.4.0-9+deb11u1          (won't fix)                                  deb     CVE-2024-10041    [38;5;178mMedium[0m      [0m0.3% (25th)    0.1           
+libsepol1           3.1-1                    3.1-1+deb11u1                                deb     CVE-2021-36087    [38;5;36mLow[0m         [0m0.5% (42nd)    0.1           
+openssl             1.1.1n                   1.1.1zj[38;5;240m, [0m[38;5;240m3.0.23[0m[38;5;240m, [0m[38;5;240m3.4.8[0m[38;5;240m, [0m[38;5;240m3.5.9[0m[38;5;240m, [0m[38;5;240m3.6.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2026-77696    [38;5;36mLow[0m         [0m0.4% (40th)    0.1           
+libjbig0            2.1-3.1+b2                                                            deb     CVE-2017-9937     [38;5;240mNegligible[0m  [0m2.9% (87th)    0.1           
+libsepol1           3.1-1                    3.1-1+deb11u1                                deb     CVE-2021-36084    [38;5;36mLow[0m         [0m0.5% (41st)    0.1           
+libpcre3            2:8.39-13                                                             deb     CVE-2019-20838    [38;5;240mNegligible[0m  [0m2.9% (87th)    0.1           
+libnghttp2-14       1.43.0-1                 (won't fix)                                  deb     CVE-2026-58055    [38;5;178mMedium[0m      [0m0.3% (17th)    0.1           
+libsepol1           3.1-1                    3.1-1+deb11u1                                deb     CVE-2021-36085    [38;5;36mLow[0m         [0m0.5% (41st)    0.1           
+openssl             1.1.1n                   [38;5;240m1.0.2zt[0m[38;5;240m, [0m1.1.1zk[38;5;240m, [0m[38;5;240m3.0.24[0m[38;5;240m, [0m[38;5;240m3.5.10[0m[38;5;240m, ...[0m        [0mbinary  CVE-2026-95690    [38;5;178mMedium[0m      [0m0.3% (20th)    0.1           
+login               1:4.8.1-1                (won't fix)                                  deb     CVE-2024-56433    [38;5;36mLow[0m         [0m0.4% (38th)    0.1           
+passwd              1:4.8.1-1                (won't fix)                                  deb     CVE-2024-56433    [38;5;36mLow[0m         [0m0.4% (38th)    0.1           
+bsdutils            1:2.36.1-8+deb11u1                                                    deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+libblkid1           2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+libmount1           2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+libsmartcols1       2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+libuuid1            2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+mount               2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+util-linux          2.36.1                   2.41.4                                       binary  CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+util-linux          2.36.1-8+deb11u1                                                      deb     CVE-2026-53615    [38;5;203mHigh[0m        [0m0.2% (7th)     0.1           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u10                     deb     CVE-2026-0992     [38;5;36mLow[0m         [0m0.5% (41st)    0.1           
+login               1:4.8.1-1                1:4.8.1-1+deb11u1                            deb     CVE-2023-4641     [38;5;178mMedium[0m      [0m0.3% (18th)    0.1           
+passwd              1:4.8.1-1                1:4.8.1-1+deb11u1                            deb     CVE-2023-4641     [38;5;178mMedium[0m      [0m0.3% (18th)    0.1           
+login               1:4.8.1-1                1:4.8.1-1+deb11u1                            deb     CVE-2023-29383    [38;5;36mLow[0m         [0m0.4% (38th)    0.1           
+passwd              1:4.8.1-1                1:4.8.1-1+deb11u1                            deb     CVE-2023-29383    [38;5;36mLow[0m         [0m0.4% (38th)    0.1           
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2023-28320    [38;5;240mNegligible[0m  [0m2.7% (86th)    0.1           
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2023-28320    [38;5;240mNegligible[0m  [0m2.7% (86th)    0.1           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2010-4756     [38;5;240mNegligible[0m  [0m2.6% (86th)    0.1           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2010-4756     [38;5;240mNegligible[0m  [0m2.6% (86th)    0.1           
+libpcre3            2:8.39-13                                                             deb     CVE-2017-7246     [38;5;240mNegligible[0m  [0m2.6% (86th)    0.1           
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1                                                 deb     CVE-2020-15719    [38;5;240mNegligible[0m  [0m2.6% (85th)    0.1           
+zlib1g              1:1.2.11.dfsg-2+deb11u1  (won't fix)                                  deb     CVE-2026-27171    [38;5;178mMedium[0m      [0m0.2% (16th)    0.1           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-6791     [38;5;178mMedium[0m      [0m0.2% (13th)    0.1           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-6791     [38;5;178mMedium[0m      [0m0.2% (13th)    0.1           
+coreutils           8.32-4+b1                (won't fix)                                  deb     CVE-2016-2781     [38;5;36mLow[0m         [0m0.4% (38th)    0.1           
+libc-bin            2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2025-8058     [38;5;178mMedium[0m      [0m0.2% (14th)    0.1           
+libc6               2.31-13+deb11u3          2.31-13+deb11u14                             deb     CVE-2025-8058     [38;5;178mMedium[0m      [0m0.2% (14th)    0.1           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-32777    [38;5;178mMedium[0m      [0m0.2% (15th)    0.1           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2019-1010025  [38;5;240mNegligible[0m  [0m2.5% (85th)    0.1           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2019-1010025  [38;5;240mNegligible[0m  [0m2.5% (85th)    0.1           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2019-9192     [38;5;240mNegligible[0m  [0m2.4% (85th)    0.1           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2019-9192     [38;5;240mNegligible[0m  [0m2.4% (85th)    0.1           
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u10                     deb     CVE-2026-1757     [38;5;178mMedium[0m      [0m0.2% (12th)    0.1           
+libxslt1.1          1.1.34-4                                                              deb     CVE-2015-9019     [38;5;240mNegligible[0m  [0m2.4% (84th)    0.1           
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-19542    [38;5;178mMedium[0m      [0m0.2% (13th)    0.1           
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-19542    [38;5;178mMedium[0m      [0m0.2% (13th)    0.1           
+libpcre3            2:8.39-13                                                             deb     CVE-2017-7245     [38;5;240mNegligible[0m  [0m2.4% (84th)    0.1           
+bsdutils            1:2.36.1-8+deb11u1                                                    deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+libblkid1           2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+libmount1           2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+libsmartcols1       2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+libuuid1            2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+mount               2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+util-linux          2.36.1                                                                binary  CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+util-linux          2.36.1-8+deb11u1                                                      deb     CVE-2026-53613    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+gpgv                2.2.27-2+deb11u1         2.2.27-2+deb11u3                             deb     CVE-2025-68973    [38;5;203mHigh[0m        [0m0.2% (5th)     0.1           
+libp11-kit0         0.23.22-1                (won't fix)                                  deb     CVE-2026-13757    [38;5;178mMedium[0m      [0m0.2% (11th)    0.1           
+openssl             1.1.1n                   [38;5;240m1.0.2zt[0m[38;5;240m, [0m1.1.1zk[38;5;240m, [0m[38;5;240m3.0.24[0m[38;5;240m, [0m[38;5;240m3.5.10[0m[38;5;240m, ...[0m        [0mbinary  CVE-2026-107493   [38;5;203mHigh[0m        [0m0.1% (4th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-76957    [38;5;203mHigh[0m        [0m0.1% (4th)     0.1           
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2025-66382    [38;5;178mMedium[0m      [0m0.2% (12th)    0.1           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u1                             deb     CVE-2025-64505    [38;5;178mMedium[0m      [0m0.2% (10th)    0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56404    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56407    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56410    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56411    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56406    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libacl1             2.2.53-10                (won't fix)                                  deb     CVE-2026-54369    [38;5;203mHigh[0m        [0m0.2% (4th)     0.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u10                             deb     CVE-2026-42014    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56408    [38;5;178mMedium[0m      [0m0.2% (7th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56403    [38;5;178mMedium[0m      [0m0.2% (7th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56405    [38;5;178mMedium[0m      [0m0.2% (7th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-72522    [38;5;178mMedium[0m      [0m0.2% (9th)     0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56412    [38;5;178mMedium[0m      [0m0.2% (9th)     0.1           
+libpng16-16         1.6.37-3                 (won't fix)                                  deb     CVE-2026-40930    [38;5;178mMedium[0m      [0m0.2% (10th)    0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-50219    [38;5;178mMedium[0m      [0m0.2% (8th)     0.1           
+libtinfo6           6.2+20201114-2           (won't fix)                                  deb     CVE-2025-6141     [38;5;178mMedium[0m      [0m0.2% (11th)    0.1           
+ncurses-base        6.2+20201114-2           (won't fix)                                  deb     CVE-2025-6141     [38;5;178mMedium[0m      [0m0.2% (11th)    0.1           
+ncurses-bin         6.2+20201114-2           (won't fix)                                  deb     CVE-2025-6141     [38;5;178mMedium[0m      [0m0.2% (11th)    0.1           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u2                             deb     CVE-2026-22801    [38;5;203mHigh[0m        [0m0.1% (2nd)     0.1           
+libgssapi-krb5-2    1.18.3-6+deb11u1                                                      deb     CVE-2018-5709     [38;5;240mNegligible[0m  [0m2.0% (82nd)    0.1           
+libk5crypto3        1.18.3-6+deb11u1                                                      deb     CVE-2018-5709     [38;5;240mNegligible[0m  [0m2.0% (82nd)    0.1           
+libkrb5-3           1.18.3-6+deb11u1                                                      deb     CVE-2018-5709     [38;5;240mNegligible[0m  [0m2.0% (82nd)    0.1           
+libkrb5support0     1.18.3-6+deb11u1                                                      deb     CVE-2018-5709     [38;5;240mNegligible[0m  [0m2.0% (82nd)    0.1           
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u4                             deb     CVE-2026-34757    [38;5;178mMedium[0m      [0m0.2% (12th)    0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2024-28757    [38;5;240mNegligible[0m  [0m2.0% (81st)    0.1           
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56409    [38;5;178mMedium[0m      [0m0.2% (7th)     0.1           
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2021-22923    [38;5;240mNegligible[0m  [0m2.0% (81st)    0.1           
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2021-22923    [38;5;240mNegligible[0m  [0m2.0% (81st)    0.1           
+libgnutls30         3.7.1-5                  3.7.1-5+deb11u9                              deb     CVE-2025-9820     [38;5;178mMedium[0m      [0m0.2% (13th)    < 0.1         
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-32778    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+libxslt1.1          1.1.34-4                                                              deb     CVE-2025-10911    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-32776    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+libsystemd0         247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-40225    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libudev1            247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-40225    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libsystemd0         247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-4105     [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+libudev1            247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-4105     [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+gpgv                2.2.27-2+deb11u1         (won't fix)                                  deb     CVE-2025-30258    [38;5;178mMedium[0m      [0m0.2% (9th)     < 0.1         
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56132    [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2026-22795    [38;5;178mMedium[0m      [0m0.2% (7th)     < 0.1         
+openssl             1.1.1n                   1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, [0m[38;5;240m3.5.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2026-22795    [38;5;178mMedium[0m      [0m0.2% (7th)     < 0.1         
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2026-22795    [38;5;178mMedium[0m      [0m0.2% (7th)     < 0.1         
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u8                      deb     CVE-2025-6170     [38;5;36mLow[0m         [0m0.3% (28th)    < 0.1         
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u9                      deb     CVE-2025-9714     [38;5;178mMedium[0m      [0m0.2% (7th)     < 0.1         
+libtiff5            4.2.0-1+deb11u1          (won't fix)                                  deb     CVE-2022-1210     [38;5;240mNegligible[0m  [0m1.8% (79th)    < 0.1         
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-68160    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+openssl             1.1.1n                   [38;5;240m1.0.2zn[0m[38;5;240m, [0m1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, ...[0m  [0mbinary  CVE-2025-68160    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-68160    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2018-10126    [38;5;240mNegligible[0m  [0m1.8% (79th)    < 0.1         
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2025-15649    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2026-56131    [38;5;178mMedium[0m      [0m0.2% (8th)     < 0.1         
+libxslt1.1          1.1.34-4                 (won't fix)                                  deb     CVE-2025-11731    [38;5;36mLow[0m         [0m0.3% (23rd)    < 0.1         
+libgcrypt20         1.8.7-6                                                               deb     CVE-2018-6829     [38;5;240mNegligible[0m  [0m1.8% (79th)    < 0.1         
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2023-31486    [38;5;240mNegligible[0m  [0m1.7% (78th)    < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2025-0725     [38;5;240mNegligible[0m  [0m1.7% (78th)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2025-0725     [38;5;240mNegligible[0m  [0m1.7% (78th)    < 0.1         
+util-linux          2.36.1                   2.42.2                                       binary  CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-15534    [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2026-15059    [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2026-15059    [38;5;178mMedium[0m      [0m0.2% (5th)     < 0.1         
+tar                 1.34+dfsg-1                                                           deb     CVE-2026-18508    [38;5;178mMedium[0m      [0m0.2% (7th)     < 0.1         
+libpng16-16         1.6.37-3                 1.6.37-3+deb11u1                             deb     CVE-2025-64506    [38;5;178mMedium[0m      [0m0.1% (4th)     < 0.1         
+libattr1            1:2.4.48-6               (won't fix)                                  deb     CVE-2026-54371    [38;5;178mMedium[0m      [0m0.1% (3rd)     < 0.1         
+bsdutils            1:2.36.1-8+deb11u1       (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libblkid1           2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libmount1           2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libsmartcols1       2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+libuuid1            2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+mount               2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+util-linux          2.36.1                   2.41.4                                       binary  CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+util-linux          2.36.1-8+deb11u1         (won't fix)                                  deb     CVE-2026-27456    [38;5;178mMedium[0m      [0m0.2% (6th)     < 0.1         
+bsdutils            1:2.36.1-8+deb11u1                                                    deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+libblkid1           2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+libmount1           2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+libsmartcols1       2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+libuuid1            2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+mount               2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+util-linux          2.36.1-8+deb11u1                                                      deb     CVE-2026-13595    [38;5;178mMedium[0m      [0m0.2% (4th)     < 0.1         
+libpng16-16         1.6.37-3                                                              deb     CVE-2019-6129     [38;5;240mNegligible[0m  [0m1.6% (76th)    < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2024-2379     [38;5;240mNegligible[0m  [0m1.5% (75th)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2024-2379     [38;5;240mNegligible[0m  [0m1.5% (75th)    < 0.1         
+libsystemd0         247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-29111    [38;5;178mMedium[0m      [0m0.1% (3rd)     < 0.1         
+libudev1            247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-29111    [38;5;178mMedium[0m      [0m0.1% (3rd)     < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2020-13529    [38;5;240mNegligible[0m  [0m1.4% (74th)    < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2020-13529    [38;5;240mNegligible[0m  [0m1.4% (74th)    < 0.1         
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-18374    [38;5;178mMedium[0m      [0m0.1% (3rd)     < 0.1         
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-18374    [38;5;178mMedium[0m      [0m0.1% (3rd)     < 0.1         
+curl                7.74.0                   8.18.0                                       binary  CVE-2025-14017    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+libxpm4             1:3.5.12-1               (won't fix)                                  deb     CVE-2026-4367     [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+libacl1             2.2.53-10                (won't fix)                                  deb     CVE-2026-54370    [38;5;203mHigh[0m        [0m< 0.1% (0th)   < 0.1         
+libbz2-1.0          1.0.8-4                  (won't fix)                                  deb     CVE-2026-42250    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+libsystemd0         247.3-7                  (won't fix)                                  deb     CVE-2026-40228    [38;5;36mLow[0m         [0m0.2% (9th)     < 0.1         
+libudev1            247.3-7                  (won't fix)                                  deb     CVE-2026-40228    [38;5;36mLow[0m         [0m0.2% (9th)     < 0.1         
+libp11-kit0         0.23.22-1                                                             deb     CVE-2026-18938    [38;5;178mMedium[0m      [0m0.1% (1st)     < 0.1         
+apt                 2.2.4                                                                 deb     CVE-2011-3374     [38;5;240mNegligible[0m  [0m1.2% (69th)    < 0.1         
+libapt-pkg6.0       2.2.4                                                                 deb     CVE-2011-3374     [38;5;240mNegligible[0m  [0m1.2% (69th)    < 0.1         
+libssl1.1           1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69418    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+openssl             1.1.1n                   1.1.1ze[38;5;240m, [0m[38;5;240m3.0.19[0m[38;5;240m, [0m[38;5;240m3.3.6[0m[38;5;240m, [0m[38;5;240m3.4.4[0m[38;5;240m, [0m[38;5;240m3.5.5[0m[38;5;240m, ...[0m    [0mbinary  CVE-2025-69418    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+openssl             1.1.1n-0+deb11u2         1.1.1w-0+deb11u5                             deb     CVE-2025-69418    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+gpgv                2.2.27-2+deb11u1         (won't fix)                                  deb     CVE-2025-68972    [38;5;178mMedium[0m      [0m0.1% (2nd)     < 0.1         
+libtiff5            4.2.0-1+deb11u1          4.2.0-1+deb11u7                              deb     CVE-2024-13978    [38;5;36mLow[0m         [0m0.2% (15th)    < 0.1         
+libgcrypt20         1.8.7-6                                                               deb     CVE-2024-2236     [38;5;240mNegligible[0m  [0m1.1% (68th)    < 0.1         
+gzip                1.10-4+deb11u1           (won't fix)                                  deb     CVE-2026-41991    [38;5;178mMedium[0m      [0m0.1% (1st)     < 0.1         
+libgssapi-krb5-2    1.18.3-6+deb11u1                                                      deb     CVE-2024-26461    [38;5;240mNegligible[0m  [0m1.1% (67th)    < 0.1         
+libk5crypto3        1.18.3-6+deb11u1                                                      deb     CVE-2024-26461    [38;5;240mNegligible[0m  [0m1.1% (67th)    < 0.1         
+libkrb5-3           1.18.3-6+deb11u1                                                      deb     CVE-2024-26461    [38;5;240mNegligible[0m  [0m1.1% (67th)    < 0.1         
+libkrb5support0     1.18.3-6+deb11u1                                                      deb     CVE-2024-26461    [38;5;240mNegligible[0m  [0m1.1% (67th)    < 0.1         
+libpcre2-8-0        10.36-2                                                               deb     CVE-2022-41409    [38;5;240mNegligible[0m  [0m1.1% (67th)    < 0.1         
+libexpat1           2.2.10-2+deb11u3         (won't fix)                                  deb     CVE-2026-24515    [38;5;36mLow[0m         [0m0.2% (10th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2022-1056     [38;5;240mNegligible[0m  [0m1.1% (66th)    < 0.1         
+gcc-10-base         10.2.1-6                                                              deb     CVE-2023-4039     [38;5;240mNegligible[0m  [0m1.0% (65th)    < 0.1         
+gcc-9-base          9.3.0-22                                                              deb     CVE-2023-4039     [38;5;240mNegligible[0m  [0m1.0% (65th)    < 0.1         
+libgcc-s1           10.2.1-6                                                              deb     CVE-2023-4039     [38;5;240mNegligible[0m  [0m1.0% (65th)    < 0.1         
+libstdc++6          10.2.1-6                                                              deb     CVE-2023-4039     [38;5;240mNegligible[0m  [0m1.0% (65th)    < 0.1         
+tar                 1.34+dfsg-1                                                           deb     CVE-2026-18477    [38;5;178mMedium[0m      [0m0.1% (1st)     < 0.1         
+gzip                1.10                                                                  binary  CVE-2026-41991    [38;5;178mMedium[0m      [0m0.1% (1st)     < 0.1         
+libsystemd0         247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-40226    [38;5;178mMedium[0m      [0m< 0.1% (0th)   < 0.1         
+libudev1            247.3-7                  247.3-7+deb11u8                              deb     CVE-2026-40226    [38;5;178mMedium[0m      [0m< 0.1% (0th)   < 0.1         
+libxml2             2.9.10+dfsg-6.7+deb11u2  2.9.10+dfsg-6.7+deb11u10                     deb     CVE-2025-8732     [38;5;36mLow[0m         [0m0.2% (9th)     < 0.1         
+login               1:4.8.1-1                                                             deb     CVE-2007-5686     [38;5;240mNegligible[0m  [0m0.9% (62nd)    < 0.1         
+passwd              1:4.8.1-1                                                             deb     CVE-2007-5686     [38;5;240mNegligible[0m  [0m0.9% (62nd)    < 0.1         
+libgssapi-krb5-2    1.18.3-6+deb11u1                                                      deb     CVE-2024-26458    [38;5;240mNegligible[0m  [0m0.8% (58th)    < 0.1         
+libk5crypto3        1.18.3-6+deb11u1                                                      deb     CVE-2024-26458    [38;5;240mNegligible[0m  [0m0.8% (58th)    < 0.1         
+libkrb5-3           1.18.3-6+deb11u1                                                      deb     CVE-2024-26458    [38;5;240mNegligible[0m  [0m0.8% (58th)    < 0.1         
+libkrb5support0     1.18.3-6+deb11u1                                                      deb     CVE-2024-26458    [38;5;240mNegligible[0m  [0m0.8% (58th)    < 0.1         
+libfreetype6        2.10.4+dfsg-1                                                         deb     CVE-2022-31782    [38;5;240mNegligible[0m  [0m0.8% (58th)    < 0.1         
+sed                 4.7-1                    (won't fix)                                  deb     CVE-2026-5958     [38;5;36mLow[0m         [0m0.2% (4th)     < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2026-16742    [38;5;178mMedium[0m      [0m< 0.1% (0th)   < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2026-16742    [38;5;178mMedium[0m      [0m< 0.1% (0th)   < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2025-15079    [38;5;240mNegligible[0m  [0m0.6% (49th)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2025-15079    [38;5;240mNegligible[0m  [0m0.6% (49th)    < 0.1         
+libc-bin            2.31-13+deb11u3                                                       deb     CVE-2026-6368     [38;5;36mLow[0m         [0m0.1% (1st)     < 0.1         
+libc6               2.31-13+deb11u3                                                       deb     CVE-2026-6368     [38;5;36mLow[0m         [0m0.1% (1st)     < 0.1         
+libpcre3            2:8.39-13                                                             deb     CVE-2017-16231    [38;5;240mNegligible[0m  [0m0.5% (47th)    < 0.1         
+libpng16-16         1.6.37-3                                                              deb     CVE-2021-4214     [38;5;240mNegligible[0m  [0m0.5% (47th)    < 0.1         
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2011-4116     [38;5;240mNegligible[0m  [0m0.5% (46th)    < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2025-15224    [38;5;240mNegligible[0m  [0m0.5% (45th)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2025-15224    [38;5;240mNegligible[0m  [0m0.5% (45th)    < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2013-4392     [38;5;240mNegligible[0m  [0m0.5% (42nd)    < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2013-4392     [38;5;240mNegligible[0m  [0m0.5% (42nd)    < 0.1         
+libssl1.1           1.1.1n-0+deb11u2                                                      deb     CVE-2025-27587    [38;5;240mNegligible[0m  [0m0.5% (42nd)    < 0.1         
+openssl             1.1.1n-0+deb11u2                                                      deb     CVE-2025-27587    [38;5;240mNegligible[0m  [0m0.5% (42nd)    < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2025-10966    [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2025-10966    [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+bsdutils            1:2.36.1-8+deb11u1                                                    deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libblkid1           2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libmount1           2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libsmartcols1       2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libuuid1            2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+mount               2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+util-linux          2.36.1-8+deb11u1                                                      deb     CVE-2022-0563     [38;5;240mNegligible[0m  [0m0.4% (39th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2023-6228     [38;5;240mNegligible[0m  [0m0.4% (37th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2023-1916     [38;5;240mNegligible[0m  [0m0.4% (35th)    < 0.1         
+libexpat1           2.2.10-2+deb11u3                                                      deb     CVE-2023-52426    [38;5;240mNegligible[0m  [0m0.4% (35th)    < 0.1         
+libgssapi-krb5-2    1.18.3-6+deb11u1                                                      deb     CVE-2026-11850    [38;5;240mNegligible[0m  [0m0.4% (32nd)    < 0.1         
+libk5crypto3        1.18.3-6+deb11u1                                                      deb     CVE-2026-11850    [38;5;240mNegligible[0m  [0m0.4% (32nd)    < 0.1         
+libkrb5-3           1.18.3-6+deb11u1                                                      deb     CVE-2026-11850    [38;5;240mNegligible[0m  [0m0.4% (32nd)    < 0.1         
+libkrb5support0     1.18.3-6+deb11u1                                                      deb     CVE-2026-11850    [38;5;240mNegligible[0m  [0m0.4% (32nd)    < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2026-9547     [38;5;240mNegligible[0m  [0m0.4% (31st)    < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2026-9547     [38;5;240mNegligible[0m  [0m0.4% (31st)    < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2023-31439    [38;5;240mNegligible[0m  [0m0.3% (30th)    < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2023-31439    [38;5;240mNegligible[0m  [0m0.3% (30th)    < 0.1         
+coreutils           8.32-4+b1                                                             deb     CVE-2017-18018    [38;5;240mNegligible[0m  [0m0.3% (30th)    < 0.1         
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1                                                 deb     CVE-2017-14159    [38;5;240mNegligible[0m  [0m0.3% (30th)    < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2023-31437    [38;5;240mNegligible[0m  [0m0.3% (29th)    < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2023-31437    [38;5;240mNegligible[0m  [0m0.3% (29th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-8177     [38;5;240mNegligible[0m  [0m0.3% (28th)    < 0.1         
+libsystemd0         247.3-7                                                               deb     CVE-2023-31438    [38;5;240mNegligible[0m  [0m0.3% (27th)    < 0.1         
+libudev1            247.3-7                                                               deb     CVE-2023-31438    [38;5;240mNegligible[0m  [0m0.3% (27th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2023-3164     [38;5;240mNegligible[0m  [0m0.3% (26th)    < 0.1         
+coreutils           8.32-4+b1                                                             deb     CVE-2025-5278     [38;5;240mNegligible[0m  [0m0.3% (26th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-61144    [38;5;240mNegligible[0m  [0m0.3% (25th)    < 0.1         
+login               1:4.8.1-1                                                             deb     CVE-2013-4235     [38;5;240mNegligible[0m  [0m0.3% (25th)    < 0.1         
+passwd              1:4.8.1-1                                                             deb     CVE-2013-4235     [38;5;240mNegligible[0m  [0m0.3% (25th)    < 0.1         
+gpgv                2.2.27-2+deb11u1                                                      deb     CVE-2022-3219     [38;5;240mNegligible[0m  [0m0.3% (25th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2023-30775    [38;5;240mNegligible[0m  [0m0.3% (23rd)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-8176     [38;5;240mNegligible[0m  [0m0.3% (23rd)    < 0.1         
+diffutils           1:3.7-5                                                               deb     CVE-2026-53910    [38;5;240mNegligible[0m  [0m0.3% (23rd)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-9165     [38;5;240mNegligible[0m  [0m0.3% (19th)    < 0.1         
+perl-base           5.32.1-4+deb11u2                                                      deb     CVE-2026-48961    [38;5;240mNegligible[0m  [0m0.3% (18th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-8961     [38;5;240mNegligible[0m  [0m0.2% (16th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-8534     [38;5;240mNegligible[0m  [0m0.2% (14th)    < 0.1         
+bsdutils            1:2.36.1-8+deb11u1                                                    deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libblkid1           2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libmount1           2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libsmartcols1       2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libuuid1            2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+mount               2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+util-linux          2.36.1-8+deb11u1                                                      deb     CVE-2025-14104    [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-8851     [38;5;240mNegligible[0m  [0m0.2% (12th)    < 0.1         
+libldap-2.4-2       2.4.57+dfsg-3+deb11u1                                                 deb     CVE-2026-22185    [38;5;240mNegligible[0m  [0m0.2% (9th)     < 0.1         
+libpng16-16         1.6.37-3                 (won't fix)                                  deb     CVE-2025-28162    [38;5;240mNegligible[0m  [0m0.2% (5th)     < 0.1         
+libpng16-16         1.6.37-3                                                              deb     CVE-2025-28164    [38;5;240mNegligible[0m  [0m0.2% (5th)     < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-61145    [38;5;240mNegligible[0m  [0m0.2% (5th)     < 0.1         
+libpng16-16         1.6.37-3                                                              deb     CVE-2026-3713     [38;5;240mNegligible[0m  [0m0.1% (4th)     < 0.1         
+libxml2             2.9.10+dfsg-6.7+deb11u2                                               deb     CVE-2026-11979    [38;5;240mNegligible[0m  [0m0.1% (4th)     < 0.1         
+coreutils           8.32-4+b1                                                             deb     CVE-2026-56392    [38;5;240mNegligible[0m  [0m0.1% (3rd)     < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2026-52491    [38;5;240mNegligible[0m  [0m0.1% (3rd)     < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2025-61143    [38;5;240mNegligible[0m  [0m0.1% (3rd)     < 0.1         
+coreutils           8.32-4+b1                                                             deb     CVE-2026-56391    [38;5;240mNegligible[0m  [0m0.1% (2nd)     < 0.1         
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2026-52492    [38;5;240mNegligible[0m  [0m0.1% (2nd)     < 0.1         
+curl                7.74.0-1.3+deb11u1                                                    deb     CVE-2025-14017    [38;5;240mNegligible[0m  [0m0.1% (2nd)     < 0.1         
+libcurl4            7.74.0-1.3+deb11u1                                                    deb     CVE-2025-14017    [38;5;240mNegligible[0m  [0m0.1% (2nd)     < 0.1         
+libgd3              2.3.0-2                  2.3.0-2+deb11u2                              deb     CVE-2026-9672     [94mUnknown[0m     [0mN/A            N/A           
+libtiff5            4.2.0-1+deb11u1                                                       deb     CVE-2026-36849    [94mUnknown[0m     [0mN/A            N/A           
